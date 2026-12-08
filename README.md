@@ -1,5 +1,5 @@
 ## **About Project**
-### This project aims at building a data warehouse with SQL Server which includes ELT processes and data modeling. Exploratory Data Analysis (EDA) is developed in Python using Pandas library. SQL Server Integration Services (SSIS) is utilized for data extraction and joining tables. Reports and interactive dashboards are developed in Power BI.
+### This project aims at building a data warehouse with SQL Server which includes ELT processes and data modeling. Exploratory Data Analysis (EDA) is developed in Python using Pandas library. SQL Server Integration Services (SSIS) is utilized for data exportation and joining tables. Reports and interactive dashboards are developed in Power BI.
 
 ## **Dataset Source**
 ### IBM HR Analytics Employee Attrition & Performance dataset is downloaded from [Kaggle](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset).
@@ -10,6 +10,13 @@
 
 ### 2. Data Flow Diagram
 <img width="1372" height="806" alt="data_flow_diagram" src="https://github.com/user-attachments/assets/cbbae550-50ff-48de-8d6e-936327a80c3c" />
+
+## **Export & Join**
+### 1. Export
+<img width="1472" height="652" alt="export" src="https://github.com/user-attachments/assets/58eb6566-ee6c-48ed-96f4-900bc55e3952" />
+
+### 2. Join
+<img width="1475" height="652" alt="join" src="https://github.com/user-attachments/assets/5770e2ba-44a5-4ebf-9532-8c5b5288c518" />
 
 ## **Visualization**
 ### 1. Dashboard
