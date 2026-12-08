@@ -1,0 +1,2102 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/30/2026 4:50:03 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="LAPTOP-3VG862QS"
+  DTS:CreatorName="LAPTOP-3VG862QS\HP"
+  DTS:DTSID="{CE62ACBE-AF63-44A4-9C06-A9D1B65417F1}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="export"
+  DTS:PackageType="5"
+  DTS:VersionBuild="5"
+  DTS:VersionGUID="{725398C6-F49F-41F4-9304-559F4FB20F42}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{2173ED64-922F-4584-9B50-1FDD163F7A72}"
+      DTS:ObjectName="Flat File Connection Manager">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="D:\Projects\ibm_hr_employee_attrition\ssis\export and join\export\dim_employee.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="key_employee"
+              DTS:DTSID="{7E1EAFDB-CC65-4500-A5AA-378E9AA389BC}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="employee_number"
+              DTS:DTSID="{CC1ACDD0-D819-4637-B872-D981FE4BD144}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="age"
+              DTS:DTSID="{05FF5B09-7B36-4EE5-93D8-5977EDAEF51F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="education"
+              DTS:DTSID="{0FC771BE-8D4F-41F6-9AC7-A8AF4FDFB88F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="education_field"
+              DTS:DTSID="{284C270E-B811-490D-9F40-E5D7E073B51C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="gender"
+              DTS:DTSID="{4FD3E2E6-7113-4C6B-9877-8FCEB4180F40}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="marital_status"
+              DTS:DTSID="{54F11326-07FB-4911-9D79-899794E5C5FD}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager 1]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{7C7E468D-7B76-4DD8-947C-7E7658953960}"
+      DTS:ObjectName="Flat File Connection Manager 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="D:\Projects\ibm_hr_employee_attrition\ssis\export and join\export\dim_job.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="key_job"
+              DTS:DTSID="{5686C639-8D4A-4424-9920-E50B3E26C8C7}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="department"
+              DTS:DTSID="{3602A92B-B620-4690-86C1-FE2FA9F31813}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="job_role"
+              DTS:DTSID="{1711D278-1B80-4B5A-8D4E-4FCB5884CC6B}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager 2]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{425EAB58-1B4F-4449-9F6D-6066A4859BC5}"
+      DTS:ObjectName="Flat File Connection Manager 2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="D:\Projects\ibm_hr_employee_attrition\ssis\export and join\export\fact_employee.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="key_fact"
+              DTS:DTSID="{D280DF7E-2994-4A2A-90F7-3E242F8A318C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="key_employee"
+              DTS:DTSID="{5B09D613-1BB6-4500-AD69-30F4B30FD13C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="key_job"
+              DTS:DTSID="{402EF197-2F22-45E8-B6FF-E0C49378FB11}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="attrition"
+              DTS:DTSID="{4C32A71D-8FB5-42EE-936F-F0C2A8ED009E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="business_travel"
+              DTS:DTSID="{7C9573A0-5665-4800-A828-FAADA084D8D2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="environment_satisfaction"
+              DTS:DTSID="{BFA30134-5FE8-427E-9009-A9790B8C772D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="job_involvement"
+              DTS:DTSID="{0A36A163-893C-43E1-8768-F9B9FD455D37}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="job_satisfaction"
+              DTS:DTSID="{C165306C-B00D-4AC5-A272-BA61CB047DF2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="overtime"
+              DTS:DTSID="{9069B844-D139-4EE3-AC4F-EC6F73186F7C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="performance_rating"
+              DTS:DTSID="{0C9EEF27-9366-4ED3-845D-727331F0A917}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="relationship_satisfaction"
+              DTS:DTSID="{000AECE1-81B1-4CE0-9646-E3BF30314164}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="worklife_balance"
+              DTS:DTSID="{E4B68D95-251E-4AE6-A64D-683926DD7F7F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="daily_rate"
+              DTS:DTSID="{A378337E-21B4-48A7-9000-3E9288D18F54}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="distance_from_home"
+              DTS:DTSID="{BA85A52E-2A8A-4F2A-BFC5-550E2CA0715E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="hourly_rate"
+              DTS:DTSID="{29A02122-DCCA-463C-8340-9C4D2D060749}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="job_level"
+              DTS:DTSID="{E88A0BA8-9C5A-466A-B09B-ED0EBB68BE6E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="monthly_income"
+              DTS:DTSID="{67AE2779-1857-4FA8-AF8B-B4B26FD78A35}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="monthly_rate"
+              DTS:DTSID="{A17B1D4D-FC45-4724-802B-4E5E4BE4F867}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="num_companies_worked"
+              DTS:DTSID="{6B154165-CEAA-4804-A384-CEB48438A065}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="percent_salary_hike"
+              DTS:DTSID="{A46F54B7-596F-4B47-96EC-6C7902402471}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="standard_hours"
+              DTS:DTSID="{F04B8092-C10C-4D93-88D1-F06E0179003D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="stock_option_level"
+              DTS:DTSID="{2BA7A47B-7948-4B37-A01B-E7C92D5E89EE}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="total_working_years"
+              DTS:DTSID="{0EE4838E-BC22-4C76-AD6D-8CE4C2182B7A}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="training_times_last_year"
+              DTS:DTSID="{7AE94944-AB33-48A0-A3EC-15CD63F5A2DB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="years_at_company"
+              DTS:DTSID="{3A942ACB-71D5-4FF5-88DA-1E9F911213B0}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="years_in_current_role"
+              DTS:DTSID="{4430EE92-AB2E-41E6-8685-6DF320197884}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="years_since_last_promotion"
+              DTS:DTSID="{F61B4D61-1575-46ED-9FC4-F377C4154779}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="years_with_current_manager"
+              DTS:DTSID="{ADDAA8A9-8FD7-4A61-9B54-C8FE47EA309C}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[LocalHost.IbmHrDW]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{B78219E1-4552-42D3-A163-1653B6E80CFC}"
+      DTS:ObjectName="LocalHost.IbmHrDW">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=.;Initial Catalog=IbmHrDW;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-export-{B78219E1-4552-42D3-A163-1653B6E80CFC}LocalHost.IbmHrDW;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Data Flow Task"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{E38ED9F5-A4F9-47F8-AA2C-16760CF1BAC3}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Data Flow Task"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Data Flow Task\dim_employee"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="dim_employee"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[gold].[dim_employee]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Data Flow Task\dim_employee.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[LocalHost.IbmHrDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[LocalHost.IbmHrDW]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[key_employee]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[key_employee]"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[key_employee]"
+                      name="key_employee"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[employee_number]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[employee_number]"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[employee_number]"
+                      name="employee_number"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[age]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[age]"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[age]"
+                      name="age"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[education]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[education]"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[education]"
+                      name="education"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[education_field]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[education_field]"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[education_field]"
+                      name="education_field"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[gender]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[gender]"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[gender]"
+                      name="gender"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[marital_status]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[marital_status]"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[marital_status]"
+                      name="marital_status"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[key_employee]"
+                      dataType="i4"
+                      name="key_employee" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[employee_number]"
+                      dataType="i4"
+                      name="employee_number" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[age]"
+                      dataType="i4"
+                      name="age" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[education]"
+                      dataType="wstr"
+                      length="50"
+                      name="education" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[education_field]"
+                      dataType="wstr"
+                      length="50"
+                      name="education_field" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[gender]"
+                      dataType="wstr"
+                      length="50"
+                      name="gender" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].ExternalColumns[marital_status]"
+                      dataType="wstr"
+                      length="50"
+                      name="marital_status" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[key_employee]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[key_employee]"
+                      name="key_employee" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[employee_number]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[employee_number]"
+                      name="employee_number" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[age]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[age]"
+                      name="age" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[education]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[education]"
+                      name="education" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[education_field]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[education_field]"
+                      name="education_field" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[gender]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[gender]"
+                      name="gender" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[marital_status]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[marital_status]"
+                      name="marital_status" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Data Flow Task\dim_employee(csv)"
+              componentClassID="Microsoft.FlatFileDestination"
+              contactInfo="Flat File Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Destination"
+              localeId="1033"
+              name="dim_employee(csv)"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether the data will overwrite or append to the destination file."
+                  name="Overwrite">true</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the text to write to the destination file before any data is written."
+                  expressionType="Notify"
+                  name="Header" />
+                <property
+                  dataType="System.Boolean"
+                  description="When text qualifier is enabled, specifies whether the text qualifier in the data written to the destination file will be escaped or not."
+                  name="EscapeQualifier">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Data Flow Task\dim_employee(csv).Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager]"
+                  connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager]"
+                  name="FlatFileConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input]"
+                  hasSideEffects="true"
+                  name="Flat File Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].Columns[key_employee]"
+                      cachedDataType="i4"
+                      cachedName="key_employee"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[key_employee]"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[key_employee]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].Columns[employee_number]"
+                      cachedDataType="i4"
+                      cachedName="employee_number"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[employee_number]"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[employee_number]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].Columns[age]"
+                      cachedDataType="i4"
+                      cachedName="age"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[age]"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[age]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].Columns[education]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="education"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[education]"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[education]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].Columns[education_field]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="education_field"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[education_field]"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[education_field]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].Columns[gender]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="gender"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[gender]"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[gender]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].Columns[marital_status]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="marital_status"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[marital_status]"
+                      lineageId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output].Columns[marital_status]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[key_employee]"
+                      dataType="i4"
+                      name="key_employee" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[employee_number]"
+                      dataType="i4"
+                      name="employee_number" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[age]"
+                      dataType="i4"
+                      name="age" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[education]"
+                      dataType="wstr"
+                      length="50"
+                      name="education" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[education_field]"
+                      dataType="wstr"
+                      length="50"
+                      name="education_field" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[gender]"
+                      dataType="wstr"
+                      length="50"
+                      name="gender" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[marital_status]"
+                      dataType="wstr"
+                      length="50"
+                      name="marital_status" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+            </component>
+            <component
+              refId="Package\Data Flow Task\dim_job"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="dim_job"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[gold].[dim_job]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Data Flow Task\dim_job.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[LocalHost.IbmHrDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[LocalHost.IbmHrDW]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].Columns[key_job]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].ExternalColumns[key_job]"
+                      lineageId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].Columns[key_job]"
+                      name="key_job"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].Columns[department]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].ExternalColumns[department]"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].Columns[department]"
+                      name="department"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].Columns[job_role]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].ExternalColumns[job_role]"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].Columns[job_role]"
+                      name="job_role"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].ExternalColumns[key_job]"
+                      dataType="i4"
+                      name="key_job" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].ExternalColumns[department]"
+                      dataType="wstr"
+                      length="50"
+                      name="department" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].ExternalColumns[job_role]"
+                      dataType="wstr"
+                      length="50"
+                      name="job_role" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Error Output].Columns[key_job]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Error Output].Columns[key_job]"
+                      name="key_job" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Error Output].Columns[department]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Error Output].Columns[department]"
+                      name="department" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Error Output].Columns[job_role]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Error Output].Columns[job_role]"
+                      name="job_role" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Data Flow Task\dim_job(csv)"
+              componentClassID="Microsoft.FlatFileDestination"
+              contactInfo="Flat File Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Destination"
+              localeId="1033"
+              name="dim_job(csv)"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether the data will overwrite or append to the destination file."
+                  name="Overwrite">true</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the text to write to the destination file before any data is written."
+                  expressionType="Notify"
+                  name="Header" />
+                <property
+                  dataType="System.Boolean"
+                  description="When text qualifier is enabled, specifies whether the text qualifier in the data written to the destination file will be escaped or not."
+                  name="EscapeQualifier">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Data Flow Task\dim_job(csv).Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager 1]"
+                  connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager 1]"
+                  name="FlatFileConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Data Flow Task\dim_job(csv).Inputs[Flat File Destination Input]"
+                  hasSideEffects="true"
+                  name="Flat File Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Data Flow Task\dim_job(csv).Inputs[Flat File Destination Input].Columns[key_job]"
+                      cachedDataType="i4"
+                      cachedName="key_job"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_job(csv).Inputs[Flat File Destination Input].ExternalColumns[key_job]"
+                      lineageId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].Columns[key_job]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\dim_job(csv).Inputs[Flat File Destination Input].Columns[department]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="department"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_job(csv).Inputs[Flat File Destination Input].ExternalColumns[department]"
+                      lineageId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].Columns[department]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\dim_job(csv).Inputs[Flat File Destination Input].Columns[job_role]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="job_role"
+                      externalMetadataColumnId="Package\Data Flow Task\dim_job(csv).Inputs[Flat File Destination Input].ExternalColumns[job_role]"
+                      lineageId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output].Columns[job_role]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_job(csv).Inputs[Flat File Destination Input].ExternalColumns[key_job]"
+                      dataType="i4"
+                      name="key_job" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_job(csv).Inputs[Flat File Destination Input].ExternalColumns[department]"
+                      dataType="wstr"
+                      length="50"
+                      name="department" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\dim_job(csv).Inputs[Flat File Destination Input].ExternalColumns[job_role]"
+                      dataType="wstr"
+                      length="50"
+                      name="job_role" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+            </component>
+            <component
+              refId="Package\Data Flow Task\fact_employee"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="fact_employee"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[gold].[fact_employee]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Data Flow Task\fact_employee.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[LocalHost.IbmHrDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[LocalHost.IbmHrDW]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[key_fact]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[key_fact]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[key_fact]"
+                      name="key_fact"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[key_employee]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[key_employee]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[key_employee]"
+                      name="key_employee"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[key_job]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[key_job]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[key_job]"
+                      name="key_job"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[attrition]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[attrition]"
+                      length="50"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[attrition]"
+                      name="attrition"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[business_travel]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[business_travel]"
+                      length="50"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[business_travel]"
+                      name="business_travel"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[environment_satisfaction]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[environment_satisfaction]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[environment_satisfaction]"
+                      name="environment_satisfaction"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[job_involvement]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[job_involvement]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[job_involvement]"
+                      name="job_involvement"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[job_satisfaction]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[job_satisfaction]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[job_satisfaction]"
+                      name="job_satisfaction"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[overtime]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[overtime]"
+                      length="50"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[overtime]"
+                      name="overtime"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[performance_rating]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[performance_rating]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[performance_rating]"
+                      name="performance_rating"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[relationship_satisfaction]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[relationship_satisfaction]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[relationship_satisfaction]"
+                      name="relationship_satisfaction"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[worklife_balance]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[worklife_balance]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[worklife_balance]"
+                      name="worklife_balance"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[daily_rate]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[daily_rate]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[daily_rate]"
+                      name="daily_rate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[distance_from_home]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[distance_from_home]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[distance_from_home]"
+                      name="distance_from_home"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[hourly_rate]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[hourly_rate]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[hourly_rate]"
+                      name="hourly_rate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[job_level]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[job_level]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[job_level]"
+                      name="job_level"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[monthly_income]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[monthly_income]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[monthly_income]"
+                      name="monthly_income"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[monthly_rate]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[monthly_rate]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[monthly_rate]"
+                      name="monthly_rate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[num_companies_worked]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[num_companies_worked]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[num_companies_worked]"
+                      name="num_companies_worked"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[percent_salary_hike]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[percent_salary_hike]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[percent_salary_hike]"
+                      name="percent_salary_hike"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[standard_hours]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[standard_hours]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[standard_hours]"
+                      name="standard_hours"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[stock_option_level]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[stock_option_level]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[stock_option_level]"
+                      name="stock_option_level"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[total_working_years]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[total_working_years]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[total_working_years]"
+                      name="total_working_years"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[training_times_last_year]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[training_times_last_year]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[training_times_last_year]"
+                      name="training_times_last_year"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_at_company]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[years_at_company]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_at_company]"
+                      name="years_at_company"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_in_current_role]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[years_in_current_role]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_in_current_role]"
+                      name="years_in_current_role"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_since_last_promotion]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[years_since_last_promotion]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_since_last_promotion]"
+                      name="years_since_last_promotion"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_with_current_manager]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[years_with_current_manager]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_with_current_manager]"
+                      name="years_with_current_manager"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[key_fact]"
+                      dataType="i4"
+                      name="key_fact" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[key_employee]"
+                      dataType="i4"
+                      name="key_employee" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[key_job]"
+                      dataType="i4"
+                      name="key_job" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[attrition]"
+                      dataType="wstr"
+                      length="50"
+                      name="attrition" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[business_travel]"
+                      dataType="wstr"
+                      length="50"
+                      name="business_travel" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[environment_satisfaction]"
+                      dataType="i4"
+                      name="environment_satisfaction" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[job_involvement]"
+                      dataType="i4"
+                      name="job_involvement" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[job_satisfaction]"
+                      dataType="i4"
+                      name="job_satisfaction" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[overtime]"
+                      dataType="wstr"
+                      length="50"
+                      name="overtime" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[performance_rating]"
+                      dataType="i4"
+                      name="performance_rating" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[relationship_satisfaction]"
+                      dataType="i4"
+                      name="relationship_satisfaction" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[worklife_balance]"
+                      dataType="i4"
+                      name="worklife_balance" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[daily_rate]"
+                      dataType="i4"
+                      name="daily_rate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[distance_from_home]"
+                      dataType="i4"
+                      name="distance_from_home" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[hourly_rate]"
+                      dataType="i4"
+                      name="hourly_rate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[job_level]"
+                      dataType="i4"
+                      name="job_level" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[monthly_income]"
+                      dataType="i4"
+                      name="monthly_income" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[monthly_rate]"
+                      dataType="i4"
+                      name="monthly_rate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[num_companies_worked]"
+                      dataType="i4"
+                      name="num_companies_worked" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[percent_salary_hike]"
+                      dataType="i4"
+                      name="percent_salary_hike" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[standard_hours]"
+                      dataType="i4"
+                      name="standard_hours" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[stock_option_level]"
+                      dataType="i4"
+                      name="stock_option_level" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[total_working_years]"
+                      dataType="i4"
+                      name="total_working_years" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[training_times_last_year]"
+                      dataType="i4"
+                      name="training_times_last_year" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[years_at_company]"
+                      dataType="i4"
+                      name="years_at_company" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[years_in_current_role]"
+                      dataType="i4"
+                      name="years_in_current_role" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[years_since_last_promotion]"
+                      dataType="i4"
+                      name="years_since_last_promotion" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].ExternalColumns[years_with_current_manager]"
+                      dataType="i4"
+                      name="years_with_current_manager" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[key_fact]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[key_fact]"
+                      name="key_fact" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[key_employee]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[key_employee]"
+                      name="key_employee" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[key_job]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[key_job]"
+                      name="key_job" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[attrition]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[attrition]"
+                      name="attrition" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[business_travel]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[business_travel]"
+                      name="business_travel" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[environment_satisfaction]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[environment_satisfaction]"
+                      name="environment_satisfaction" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[job_involvement]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[job_involvement]"
+                      name="job_involvement" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[job_satisfaction]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[job_satisfaction]"
+                      name="job_satisfaction" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[overtime]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[overtime]"
+                      name="overtime" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[performance_rating]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[performance_rating]"
+                      name="performance_rating" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[relationship_satisfaction]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[relationship_satisfaction]"
+                      name="relationship_satisfaction" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[worklife_balance]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[worklife_balance]"
+                      name="worklife_balance" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[daily_rate]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[daily_rate]"
+                      name="daily_rate" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[distance_from_home]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[distance_from_home]"
+                      name="distance_from_home" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[hourly_rate]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[hourly_rate]"
+                      name="hourly_rate" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[job_level]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[job_level]"
+                      name="job_level" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[monthly_income]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[monthly_income]"
+                      name="monthly_income" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[monthly_rate]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[monthly_rate]"
+                      name="monthly_rate" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[num_companies_worked]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[num_companies_worked]"
+                      name="num_companies_worked" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[percent_salary_hike]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[percent_salary_hike]"
+                      name="percent_salary_hike" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[standard_hours]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[standard_hours]"
+                      name="standard_hours" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[stock_option_level]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[stock_option_level]"
+                      name="stock_option_level" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[total_working_years]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[total_working_years]"
+                      name="total_working_years" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[training_times_last_year]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[training_times_last_year]"
+                      name="training_times_last_year" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[years_at_company]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[years_at_company]"
+                      name="years_at_company" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[years_in_current_role]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[years_in_current_role]"
+                      name="years_in_current_role" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[years_since_last_promotion]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[years_since_last_promotion]"
+                      name="years_since_last_promotion" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[years_with_current_manager]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[years_with_current_manager]"
+                      name="years_with_current_manager" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Data Flow Task\fact_employee(csv)"
+              componentClassID="Microsoft.FlatFileDestination"
+              contactInfo="Flat File Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Destination"
+              localeId="1033"
+              name="fact_employee(csv)"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether the data will overwrite or append to the destination file."
+                  name="Overwrite">true</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the text to write to the destination file before any data is written."
+                  expressionType="Notify"
+                  name="Header" />
+                <property
+                  dataType="System.Boolean"
+                  description="When text qualifier is enabled, specifies whether the text qualifier in the data written to the destination file will be escaped or not."
+                  name="EscapeQualifier">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Data Flow Task\fact_employee(csv).Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager 2]"
+                  connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager 2]"
+                  name="FlatFileConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input]"
+                  hasSideEffects="true"
+                  name="Flat File Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[key_fact]"
+                      cachedDataType="i4"
+                      cachedName="key_fact"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[key_fact]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[key_fact]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[key_employee]"
+                      cachedDataType="i4"
+                      cachedName="key_employee"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[key_employee]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[key_employee]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[key_job]"
+                      cachedDataType="i4"
+                      cachedName="key_job"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[key_job]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[key_job]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[attrition]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="attrition"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[attrition]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[attrition]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[business_travel]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="business_travel"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[business_travel]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[business_travel]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[environment_satisfaction]"
+                      cachedDataType="i4"
+                      cachedName="environment_satisfaction"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[environment_satisfaction]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[environment_satisfaction]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[job_involvement]"
+                      cachedDataType="i4"
+                      cachedName="job_involvement"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[job_involvement]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[job_involvement]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[job_satisfaction]"
+                      cachedDataType="i4"
+                      cachedName="job_satisfaction"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[job_satisfaction]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[job_satisfaction]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[overtime]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="overtime"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[overtime]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[overtime]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[performance_rating]"
+                      cachedDataType="i4"
+                      cachedName="performance_rating"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[performance_rating]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[performance_rating]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[relationship_satisfaction]"
+                      cachedDataType="i4"
+                      cachedName="relationship_satisfaction"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[relationship_satisfaction]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[relationship_satisfaction]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[worklife_balance]"
+                      cachedDataType="i4"
+                      cachedName="worklife_balance"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[worklife_balance]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[worklife_balance]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[daily_rate]"
+                      cachedDataType="i4"
+                      cachedName="daily_rate"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[daily_rate]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[daily_rate]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[distance_from_home]"
+                      cachedDataType="i4"
+                      cachedName="distance_from_home"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[distance_from_home]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[distance_from_home]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[hourly_rate]"
+                      cachedDataType="i4"
+                      cachedName="hourly_rate"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[hourly_rate]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[hourly_rate]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[job_level]"
+                      cachedDataType="i4"
+                      cachedName="job_level"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[job_level]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[job_level]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[monthly_income]"
+                      cachedDataType="i4"
+                      cachedName="monthly_income"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[monthly_income]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[monthly_income]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[monthly_rate]"
+                      cachedDataType="i4"
+                      cachedName="monthly_rate"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[monthly_rate]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[monthly_rate]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[num_companies_worked]"
+                      cachedDataType="i4"
+                      cachedName="num_companies_worked"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[num_companies_worked]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[num_companies_worked]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[percent_salary_hike]"
+                      cachedDataType="i4"
+                      cachedName="percent_salary_hike"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[percent_salary_hike]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[percent_salary_hike]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[standard_hours]"
+                      cachedDataType="i4"
+                      cachedName="standard_hours"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[standard_hours]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[standard_hours]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[stock_option_level]"
+                      cachedDataType="i4"
+                      cachedName="stock_option_level"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[stock_option_level]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[stock_option_level]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[total_working_years]"
+                      cachedDataType="i4"
+                      cachedName="total_working_years"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[total_working_years]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[total_working_years]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[training_times_last_year]"
+                      cachedDataType="i4"
+                      cachedName="training_times_last_year"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[training_times_last_year]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[training_times_last_year]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[years_at_company]"
+                      cachedDataType="i4"
+                      cachedName="years_at_company"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[years_at_company]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_at_company]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[years_in_current_role]"
+                      cachedDataType="i4"
+                      cachedName="years_in_current_role"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[years_in_current_role]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_in_current_role]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[years_since_last_promotion]"
+                      cachedDataType="i4"
+                      cachedName="years_since_last_promotion"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[years_since_last_promotion]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_since_last_promotion]" />
+                    <inputColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].Columns[years_with_current_manager]"
+                      cachedDataType="i4"
+                      cachedName="years_with_current_manager"
+                      externalMetadataColumnId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[years_with_current_manager]"
+                      lineageId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output].Columns[years_with_current_manager]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[key_fact]"
+                      dataType="i4"
+                      name="key_fact" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[key_employee]"
+                      dataType="i4"
+                      name="key_employee" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[key_job]"
+                      dataType="i4"
+                      name="key_job" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[attrition]"
+                      dataType="wstr"
+                      length="50"
+                      name="attrition" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[business_travel]"
+                      dataType="wstr"
+                      length="50"
+                      name="business_travel" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[environment_satisfaction]"
+                      dataType="i4"
+                      name="environment_satisfaction" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[job_involvement]"
+                      dataType="i4"
+                      name="job_involvement" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[job_satisfaction]"
+                      dataType="i4"
+                      name="job_satisfaction" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[overtime]"
+                      dataType="wstr"
+                      length="50"
+                      name="overtime" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[performance_rating]"
+                      dataType="i4"
+                      name="performance_rating" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[relationship_satisfaction]"
+                      dataType="i4"
+                      name="relationship_satisfaction" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[worklife_balance]"
+                      dataType="i4"
+                      name="worklife_balance" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[daily_rate]"
+                      dataType="i4"
+                      name="daily_rate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[distance_from_home]"
+                      dataType="i4"
+                      name="distance_from_home" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[hourly_rate]"
+                      dataType="i4"
+                      name="hourly_rate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[job_level]"
+                      dataType="i4"
+                      name="job_level" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[monthly_income]"
+                      dataType="i4"
+                      name="monthly_income" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[monthly_rate]"
+                      dataType="i4"
+                      name="monthly_rate" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[num_companies_worked]"
+                      dataType="i4"
+                      name="num_companies_worked" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[percent_salary_hike]"
+                      dataType="i4"
+                      name="percent_salary_hike" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[standard_hours]"
+                      dataType="i4"
+                      name="standard_hours" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[stock_option_level]"
+                      dataType="i4"
+                      name="stock_option_level" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[total_working_years]"
+                      dataType="i4"
+                      name="total_working_years" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[training_times_last_year]"
+                      dataType="i4"
+                      name="training_times_last_year" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[years_at_company]"
+                      dataType="i4"
+                      name="years_at_company" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[years_in_current_role]"
+                      dataType="i4"
+                      name="years_in_current_role" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[years_since_last_promotion]"
+                      dataType="i4"
+                      name="years_since_last_promotion" />
+                    <externalMetadataColumn
+                      refId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input].ExternalColumns[years_with_current_manager]"
+                      dataType="i4"
+                      name="years_with_current_manager" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Data Flow Task.Paths[OLE DB Source Output]"
+              endId="Package\Data Flow Task\dim_employee(csv).Inputs[Flat File Destination Input]"
+              name="OLE DB Source Output"
+              startId="Package\Data Flow Task\dim_employee.Outputs[OLE DB Source Output]" />
+            <path
+              refId="Package\Data Flow Task.Paths[OLE DB Source Output1]"
+              endId="Package\Data Flow Task\dim_job(csv).Inputs[Flat File Destination Input]"
+              name="OLE DB Source Output"
+              startId="Package\Data Flow Task\dim_job.Outputs[OLE DB Source Output]" />
+            <path
+              refId="Package\Data Flow Task.Paths[OLE DB Source Output2]"
+              endId="Package\Data Flow Task\fact_employee(csv).Inputs[Flat File Destination Input]"
+              name="OLE DB Source Output"
+              startId="Package\Data Flow Task\fact_employee.Outputs[OLE DB Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="150.4,41.6"
+          Id="Package\Data Flow Task"
+          TopLeft="149.285714603504,72.6470587598514" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Data Flow Task">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="139.2,41.6"
+          Id="Package\Data Flow Task\dim_job(csv)"
+          TopLeft="285.714286322496,172.058823378596" />
+        <NodeLayout
+          Size="147.2,41.6"
+          Id="Package\Data Flow Task\fact_employee"
+          TopLeft="488.571429611468,42.8235293742282" />
+        <NodeLayout
+          Size="116,41.6"
+          Id="Package\Data Flow Task\dim_job"
+          TopLeft="300.714286354428,42.0588234925456" />
+        <NodeLayout
+          Size="170.4,41.6"
+          Id="Package\Data Flow Task\fact_employee(csv)"
+          TopLeft="478.571429590181,170.52941161523" />
+        <NodeLayout
+          Size="169.6,41.6"
+          Id="Package\Data Flow Task\dim_employee(csv)"
+          TopLeft="65.000000138368,173.588235141961" />
+        <NodeLayout
+          Size="146.4,41.6"
+          Id="Package\Data Flow Task\dim_employee"
+          TopLeft="77.142857307074,42.0588234925456" />
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[OLE DB Source Output2]"
+          TopLeft="562.971429600825,84.4235293742282">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,86.105882241002"
+              Start="0,0"
+              End="0,78.605882241002">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,78.605882241002" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[OLE DB Source Output1]"
+          TopLeft="357.014286338462,83.6588234925456">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,88.3999998860499"
+              Start="0,0"
+              End="0,80.8999998860499">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,80.8999998860499" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Data Flow Task.Paths[OLE DB Source Output]"
+          TopLeft="150.071428722721,83.6588234925456">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,89.9294116494152"
+              Start="0,0"
+              End="0,82.4294116494152">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,82.4294116494152" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Data Flow Task\fact_employee">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Data Flow Task\dim_job">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Data Flow Task\dim_employee">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

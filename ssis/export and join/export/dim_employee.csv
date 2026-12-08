@@ -1,0 +1,1471 @@
+key_employee,employee_number,age,education,education_field,gender,marital_status
+1,1,41,College,Life Sciences,Female,Single
+2,2,49,Below College,Life Sciences,Male,Married
+3,4,37,College,Other,Male,Single
+4,5,33,Master,Life Sciences,Female,Married
+5,7,27,Below College,Medical,Male,Married
+6,8,32,College,Life Sciences,Male,Single
+7,10,59,Bachelor,Medical,Female,Married
+8,11,30,Below College,Life Sciences,Male,Divorced
+9,12,38,Bachelor,Life Sciences,Male,Single
+10,13,36,Bachelor,Medical,Male,Married
+11,14,35,Bachelor,Medical,Male,Married
+12,15,29,College,Life Sciences,Female,Single
+13,16,31,Below College,Life Sciences,Male,Divorced
+14,18,34,College,Medical,Male,Divorced
+15,19,28,Bachelor,Life Sciences,Male,Single
+16,20,29,Master,Life Sciences,Female,Divorced
+17,21,32,College,Life Sciences,Male,Divorced
+18,22,22,College,Medical,Male,Divorced
+19,23,53,Master,Life Sciences,Female,Married
+20,24,38,Bachelor,Life Sciences,Male,Single
+21,26,24,College,Other,Female,Divorced
+22,27,36,Master,Life Sciences,Male,Single
+23,28,34,Master,Life Sciences,Female,Single
+24,30,21,College,Life Sciences,Male,Single
+25,31,34,Below College,Medical,Male,Single
+26,32,53,Bachelor,Other,Female,Divorced
+27,33,32,Below College,Life Sciences,Female,Single
+28,35,42,Master,Marketing,Male,Married
+29,36,44,Master,Medical,Female,Married
+30,38,46,Master,Marketing,Female,Single
+31,39,33,Bachelor,Medical,Male,Single
+32,40,44,Master,Other,Male,Married
+33,41,30,College,Medical,Male,Single
+34,42,39,Bachelor,Technical Degree,Male,Married
+35,45,24,Bachelor,Medical,Male,Married
+36,46,43,College,Medical,Female,Divorced
+37,47,50,College,Marketing,Male,Married
+38,49,35,Bachelor,Marketing,Female,Married
+39,51,36,Master,Life Sciences,Female,Married
+40,52,33,Bachelor,Life Sciences,Female,Married
+41,53,35,College,Other,Male,Divorced
+42,54,27,Master,Life Sciences,Female,Divorced
+43,55,26,Bachelor,Life Sciences,Male,Single
+44,56,27,Bachelor,Life Sciences,Male,Single
+45,57,30,College,Medical,Female,Single
+46,58,41,Bachelor,Technical Degree,Female,Married
+47,60,34,Master,Marketing,Male,Single
+48,61,37,College,Life Sciences,Male,Married
+49,62,46,Master,Marketing,Male,Single
+50,63,35,Below College,Life Sciences,Male,Married
+51,64,48,College,Life Sciences,Male,Single
+52,65,28,Master,Technical Degree,Male,Single
+53,68,44,Doctor,Marketing,Female,Divorced
+54,70,35,College,Medical,Male,Married
+55,72,26,Bachelor,Marketing,Female,Married
+56,73,33,College,Life Sciences,Female,Single
+57,74,35,Doctor,Life Sciences,Male,Married
+58,75,35,Master,Medical,Female,Married
+59,76,31,Master,Life Sciences,Male,Divorced
+60,77,37,Master,Life Sciences,Male,Divorced
+61,78,32,Bachelor,Medical,Male,Married
+62,79,38,Doctor,Life Sciences,Female,Single
+63,80,50,College,Medical,Female,Divorced
+64,81,59,Bachelor,Life Sciences,Female,Single
+65,83,36,Bachelor,Technical Degree,Female,Divorced
+66,84,55,Bachelor,Medical,Female,Divorced
+67,85,36,Bachelor,Life Sciences,Male,Single
+68,86,45,Bachelor,Life Sciences,Male,Divorced
+69,88,35,Bachelor,Medical,Male,Married
+70,90,36,Bachelor,Medical,Male,Married
+71,91,59,Below College,Life Sciences,Female,Single
+72,94,29,Bachelor,Life Sciences,Male,Married
+73,95,31,Master,Medical,Male,Single
+74,96,32,Bachelor,Life Sciences,Male,Married
+75,97,36,Bachelor,Life Sciences,Female,Married
+76,98,31,Master,Life Sciences,Female,Single
+77,100,35,Master,Marketing,Male,Single
+78,101,45,Master,Other,Male,Married
+79,102,37,Master,Medical,Male,Single
+80,103,46,College,Medical,Male,Divorced
+81,104,30,Below College,Life Sciences,Male,Married
+82,105,35,Bachelor,Medical,Male,Single
+83,106,55,College,Life Sciences,Male,Married
+84,107,38,Bachelor,Medical,Female,Divorced
+85,110,34,College,Medical,Male,Married
+86,112,56,Bachelor,Life Sciences,Male,Single
+87,113,23,Below College,Technical Degree,Male,Divorced
+88,116,51,Master,Life Sciences,Male,Married
+89,117,30,Bachelor,Life Sciences,Male,Married
+90,118,46,College,Medical,Male,Single
+91,119,40,Master,Life Sciences,Male,Married
+92,120,51,Master,Marketing,Male,Single
+93,121,30,College,Medical,Female,Divorced
+94,124,46,Bachelor,Medical,Male,Married
+95,125,32,Master,Medical,Male,Single
+96,126,54,Master,Technical Degree,Female,Married
+97,128,24,College,Other,Female,Married
+98,129,28,Bachelor,Medical,Male,Married
+99,131,58,Master,Medical,Male,Single
+100,132,44,Bachelor,Medical,Male,Married
+101,133,37,Master,Human Resources,Male,Divorced
+102,134,32,Below College,Life Sciences,Male,Single
+103,137,20,Bachelor,Life Sciences,Female,Single
+104,138,34,Master,Other,Female,Single
+105,139,37,College,Life Sciences,Male,Divorced
+106,140,59,Master,Human Resources,Female,Married
+107,141,50,Bachelor,Life Sciences,Female,Married
+108,142,25,Bachelor,Marketing,Male,Single
+109,143,25,Below College,Medical,Male,Married
+110,144,22,Bachelor,Medical,Female,Single
+111,145,51,Master,Medical,Female,Single
+112,147,34,Bachelor,Life Sciences,Male,Single
+113,148,54,Bachelor,Human Resources,Female,Single
+114,150,24,Below College,Life Sciences,Male,Married
+115,151,34,Master,Life Sciences,Female,Divorced
+116,152,37,Bachelor,Life Sciences,Male,Single
+117,153,34,Bachelor,Medical,Female,Single
+118,154,36,College,Technical Degree,Female,Married
+119,155,36,College,Life Sciences,Female,Divorced
+120,158,43,College,Life Sciences,Male,Married
+121,159,30,Bachelor,Life Sciences,Male,Divorced
+122,160,33,College,Marketing,Male,Married
+123,161,56,Master,Life Sciences,Female,Married
+124,162,51,Bachelor,Life Sciences,Male,Single
+125,163,31,Master,Life Sciences,Male,Married
+126,164,26,Bachelor,Other,Female,Married
+127,165,58,Master,Medical,Female,Married
+128,167,19,Below College,Marketing,Male,Single
+129,169,22,Below College,Technical Degree,Male,Married
+130,170,49,Master,Medical,Female,Married
+131,171,43,Bachelor,Medical,Female,Single
+132,174,50,Bachelor,Marketing,Female,Single
+133,175,31,Bachelor,Life Sciences,Female,Married
+134,176,41,Below College,Life Sciences,Male,Divorced
+135,177,26,Below College,Life Sciences,Female,Married
+136,178,36,College,Medical,Male,Divorced
+137,179,51,Master,Life Sciences,Male,Single
+138,182,39,Master,Life Sciences,Female,Married
+139,183,25,Bachelor,Life Sciences,Male,Married
+140,184,30,Bachelor,Human Resources,Male,Married
+141,190,32,Bachelor,Medical,Female,Single
+142,192,45,Bachelor,Medical,Male,Single
+143,193,38,Doctor,Technical Degree,Female,Single
+144,194,30,Bachelor,Life Sciences,Female,Single
+145,195,32,College,Medical,Male,Divorced
+146,197,30,Bachelor,Technical Degree,Female,Divorced
+147,198,30,Below College,Medical,Male,Single
+148,199,41,Bachelor,Life Sciences,Male,Divorced
+149,200,41,Master,Life Sciences,Male,Married
+150,201,19,Below College,Medical,Female,Single
+151,202,40,Bachelor,Medical,Female,Divorced
+152,204,35,Doctor,Marketing,Male,Married
+153,205,53,College,Marketing,Male,Married
+154,206,45,Bachelor,Life Sciences,Male,Divorced
+155,207,32,Bachelor,Marketing,Female,Single
+156,208,29,Below College,Technical Degree,Male,Married
+157,211,51,Master,Medical,Male,Married
+158,214,58,Bachelor,Medical,Female,Married
+159,215,40,Master,Marketing,Male,Married
+160,216,34,Master,Marketing,Female,Married
+161,217,22,Below College,Medical,Male,Married
+162,218,27,Bachelor,Medical,Male,Divorced
+163,221,28,Bachelor,Medical,Male,Married
+164,223,57,College,Life Sciences,Male,Divorced
+165,224,27,Bachelor,Medical,Male,Divorced
+166,226,50,Bachelor,Life Sciences,Female,Single
+167,227,41,Bachelor,Life Sciences,Male,Divorced
+168,228,30,Bachelor,Life Sciences,Female,Married
+169,230,38,Master,Life Sciences,Female,Single
+170,231,32,Doctor,Life Sciences,Male,Single
+171,233,27,Bachelor,Technical Degree,Male,Married
+172,235,19,Below College,Technical Degree,Female,Single
+173,238,36,College,Medical,Male,Single
+174,239,30,Bachelor,Medical,Male,Divorced
+175,240,45,College,Life Sciences,Female,Divorced
+176,241,56,Bachelor,Life Sciences,Female,Divorced
+177,242,33,Bachelor,Life Sciences,Male,Single
+178,243,19,Bachelor,Life Sciences,Male,Single
+179,244,46,College,Marketing,Female,Divorced
+180,245,38,College,Life Sciences,Female,Single
+181,246,31,Below College,Medical,Female,Married
+182,247,34,College,Medical,Female,Single
+183,248,41,College,Marketing,Female,Single
+184,249,50,Bachelor,Medical,Male,Married
+185,250,53,College,Medical,Female,Divorced
+186,252,33,Bachelor,Medical,Female,Married
+187,253,40,Below College,Medical,Female,Married
+188,254,55,Master,Medical,Male,Single
+189,256,34,Below College,Life Sciences,Male,Married
+190,258,51,Bachelor,Medical,Female,Single
+191,259,52,Master,Life Sciences,Male,Married
+192,260,27,Bachelor,Medical,Female,Single
+193,261,35,College,Life Sciences,Male,Married
+194,262,43,Bachelor,Medical,Male,Divorced
+195,264,45,College,Medical,Male,Married
+196,267,37,Bachelor,Life Sciences,Male,Married
+197,269,35,Bachelor,Medical,Female,Single
+198,270,42,College,Medical,Female,Divorced
+199,271,38,Master,Life Sciences,Male,Married
+200,273,38,Bachelor,Technical Degree,Male,Married
+201,274,27,Below College,Technical Degree,Male,Married
+202,275,49,Master,Life Sciences,Male,Divorced
+203,277,34,Master,Medical,Male,Divorced
+204,281,40,College,Medical,Male,Married
+205,282,38,Below College,Medical,Male,Married
+206,283,29,Bachelor,Marketing,Female,Married
+207,284,22,Bachelor,Life Sciences,Male,Divorced
+208,286,36,Below College,Medical,Female,Single
+209,287,40,Doctor,Life Sciences,Male,Married
+210,288,46,Master,Medical,Male,Divorced
+211,291,32,Master,Medical,Male,Married
+212,292,30,Below College,Life Sciences,Male,Single
+213,293,27,Bachelor,Life Sciences,Female,Single
+214,296,51,Master,Life Sciences,Male,Married
+215,297,30,Bachelor,Technical Degree,Female,Single
+216,298,41,Bachelor,Life Sciences,Female,Single
+217,299,30,Master,Marketing,Female,Single
+218,300,29,Bachelor,Technical Degree,Male,Single
+219,302,45,Bachelor,Medical,Female,Single
+220,303,54,Bachelor,Marketing,Female,Married
+221,304,36,College,Life Sciences,Male,Single
+222,305,33,Master,Medical,Female,Married
+223,306,37,Bachelor,Other,Male,Divorced
+224,307,38,Bachelor,Life Sciences,Male,Divorced
+225,308,31,Master,Medical,Male,Married
+226,309,59,Bachelor,Life Sciences,Male,Married
+227,311,37,Master,Marketing,Male,Divorced
+228,312,29,Below College,Medical,Female,Married
+229,314,35,Bachelor,Marketing,Female,Single
+230,315,29,Below College,Medical,Male,Single
+231,316,52,Bachelor,Life Sciences,Female,Single
+232,319,42,College,Technical Degree,Male,Married
+233,321,59,College,Medical,Male,Married
+234,323,50,Master,Medical,Female,Divorced
+235,325,33,Bachelor,Medical,Male,Married
+236,327,43,Bachelor,Marketing,Female,Married
+237,328,33,College,Life Sciences,Female,Married
+238,329,52,Master,Life Sciences,Male,Single
+239,330,32,College,Life Sciences,Female,Married
+240,331,32,Bachelor,Life Sciences,Male,Single
+241,332,39,Master,Medical,Female,Divorced
+242,333,32,Master,Marketing,Male,Married
+243,334,41,College,Life Sciences,Male,Divorced
+244,335,40,College,Technical Degree,Male,Divorced
+245,336,45,Bachelor,Other,Male,Married
+246,337,31,Master,Medical,Male,Divorced
+247,338,33,Master,Life Sciences,Female,Married
+248,339,34,Master,Life Sciences,Male,Married
+249,340,37,College,Medical,Female,Married
+250,341,45,Master,Life Sciences,Male,Married
+251,342,37,Bachelor,Medical,Male,Divorced
+252,343,39,Master,Technical Degree,Female,Single
+253,346,29,Bachelor,Life Sciences,Male,Single
+254,347,42,College,Life Sciences,Female,Single
+255,349,29,College,Marketing,Male,Divorced
+256,350,25,Bachelor,Life Sciences,Female,Married
+257,351,42,Bachelor,Medical,Female,Divorced
+258,352,40,College,Medical,Male,Divorced
+259,353,51,Bachelor,Life Sciences,Male,Married
+260,355,31,College,Medical,Male,Single
+261,359,32,Bachelor,Life Sciences,Male,Married
+262,361,38,College,Life Sciences,Male,Married
+263,362,32,Below College,Technical Degree,Male,Single
+264,363,46,Bachelor,Technical Degree,Female,Married
+265,364,28,Master,Life Sciences,Male,Single
+266,366,29,Bachelor,Medical,Male,Married
+267,367,31,Bachelor,Medical,Male,Married
+268,369,25,College,Life Sciences,Male,Divorced
+269,372,45,College,Medical,Male,Married
+270,373,36,Bachelor,Life Sciences,Male,Married
+271,374,55,Bachelor,Medical,Male,Single
+272,376,47,Master,Life Sciences,Male,Married
+273,377,28,Bachelor,Medical,Male,Married
+274,378,37,Master,Medical,Male,Married
+275,379,21,College,Medical,Male,Single
+276,380,37,Master,Medical,Female,Divorced
+277,381,35,Bachelor,Life Sciences,Female,Divorced
+278,382,38,College,Medical,Female,Divorced
+279,384,26,Bachelor,Life Sciences,Female,Divorced
+280,385,50,Below College,Life Sciences,Male,Divorced
+281,386,53,Master,Medical,Male,Married
+282,387,42,Below College,Life Sciences,Male,Married
+283,388,29,College,Life Sciences,Male,Single
+284,389,55,College,Technical Degree,Male,Married
+285,390,26,College,Medical,Male,Married
+286,391,37,Bachelor,Life Sciences,Female,Single
+287,392,44,Bachelor,Life Sciences,Male,Divorced
+288,393,38,Master,Life Sciences,Male,Divorced
+289,394,26,Master,Medical,Male,Divorced
+290,395,28,College,Life Sciences,Female,Single
+291,396,49,Master,Life Sciences,Female,Single
+292,397,36,Bachelor,Technical Degree,Male,Single
+293,399,31,Bachelor,Marketing,Female,Divorced
+294,401,26,Master,Marketing,Male,Single
+295,403,37,Bachelor,Medical,Male,Married
+296,404,42,Bachelor,Marketing,Female,Married
+297,405,18,Bachelor,Life Sciences,Male,Single
+298,406,35,Bachelor,Marketing,Male,Married
+299,407,36,Master,Life Sciences,Male,Married
+300,408,51,Bachelor,Medical,Male,Divorced
+301,410,41,Master,Life Sciences,Male,Single
+302,411,18,Bachelor,Medical,Female,Single
+303,412,28,College,Medical,Male,Single
+304,416,31,Bachelor,Technical Degree,Male,Married
+305,417,39,Bachelor,Medical,Male,Divorced
+306,419,36,Master,Life Sciences,Female,Married
+307,420,32,Bachelor,Life Sciences,Male,Married
+308,421,38,College,Life Sciences,Female,Married
+309,422,58,Master,Life Sciences,Male,Divorced
+310,423,31,Master,Technical Degree,Male,Married
+311,424,31,Bachelor,Human Resources,Male,Married
+312,425,45,Bachelor,Life Sciences,Male,Divorced
+313,426,31,Master,Life Sciences,Male,Divorced
+314,428,33,Master,Life Sciences,Female,Married
+315,429,39,Below College,Medical,Male,Married
+316,430,43,Master,Life Sciences,Female,Single
+317,431,49,College,Technical Degree,Female,Single
+318,433,52,Master,Medical,Male,Married
+319,434,27,Bachelor,Life Sciences,Female,Single
+320,436,32,College,Technical Degree,Female,Married
+321,437,27,Bachelor,Life Sciences,Male,Single
+322,438,31,Bachelor,Marketing,Male,Divorced
+323,439,32,Master,Medical,Female,Single
+324,440,28,Master,Medical,Male,Married
+325,441,30,College,Medical,Female,Married
+326,442,31,College,Life Sciences,Female,Married
+327,444,39,College,Medical,Male,Married
+328,445,39,College,Medical,Female,Married
+329,446,33,Bachelor,Marketing,Male,Single
+330,447,47,Doctor,Life Sciences,Male,Married
+331,448,43,Master,Life Sciences,Female,Divorced
+332,449,27,Below College,Marketing,Male,Married
+333,450,54,Master,Life Sciences,Female,Single
+334,451,43,Bachelor,Life Sciences,Female,Married
+335,452,45,Master,Other,Male,Married
+336,453,40,College,Medical,Male,Married
+337,454,29,Master,Other,Male,Married
+338,455,29,Doctor,Other,Male,Single
+339,456,30,Bachelor,Marketing,Female,Divorced
+340,458,27,Master,Marketing,Female,Married
+341,460,37,College,Medical,Male,Divorced
+342,461,38,College,Life Sciences,Male,Divorced
+343,462,31,Master,Medical,Female,Single
+344,463,29,Below College,Marketing,Female,Divorced
+345,464,35,Master,Technical Degree,Male,Single
+346,465,23,Below College,Life Sciences,Male,Divorced
+347,466,41,Bachelor,Medical,Male,Single
+348,467,47,Below College,Medical,Male,Single
+349,468,42,Doctor,Life Sciences,Female,Single
+350,469,29,Bachelor,Life Sciences,Male,Married
+351,470,42,Below College,Technical Degree,Male,Divorced
+352,471,32,Bachelor,Medical,Female,Married
+353,473,48,Below College,Medical,Female,Married
+354,474,37,Bachelor,Medical,Male,Divorced
+355,475,30,College,Technical Degree,Female,Married
+356,476,26,Bachelor,Life Sciences,Male,Married
+357,477,42,Master,Other,Male,Single
+358,478,21,Below College,Technical Degree,Female,Single
+359,479,36,Doctor,Medical,Female,Single
+360,481,36,Master,Medical,Male,Married
+361,482,57,Master,Medical,Male,Married
+362,483,40,Master,Life Sciences,Female,Married
+363,484,21,College,Medical,Male,Single
+364,485,33,Bachelor,Marketing,Female,Single
+365,486,37,Bachelor,Medical,Female,Married
+366,487,46,Master,Medical,Female,Married
+367,488,41,Bachelor,Marketing,Male,Single
+368,491,50,Bachelor,Technical Degree,Male,Single
+369,492,40,College,Marketing,Male,Married
+370,493,31,Master,Life Sciences,Male,Single
+371,494,21,Bachelor,Life Sciences,Female,Single
+372,495,29,Bachelor,Life Sciences,Male,Single
+373,496,35,Master,Life Sciences,Male,Single
+374,497,27,College,Medical,Male,Divorced
+375,498,28,Master,Life Sciences,Male,Single
+376,499,49,Bachelor,Other,Male,Single
+377,500,51,College,Life Sciences,Female,Married
+378,501,36,Bachelor,Life Sciences,Female,Married
+379,502,34,Bachelor,Marketing,Male,Single
+380,505,55,Bachelor,Life Sciences,Female,Single
+381,507,24,Master,Marketing,Female,Divorced
+382,508,30,Below College,Technical Degree,Male,Married
+383,510,26,Below College,Technical Degree,Male,Single
+384,511,22,Bachelor,Medical,Female,Married
+385,513,36,College,Medical,Male,Married
+386,514,30,Bachelor,Technical Degree,Male,Single
+387,515,37,Bachelor,Life Sciences,Female,Divorced
+388,516,40,College,Marketing,Female,Divorced
+389,517,42,Master,Life Sciences,Female,Divorced
+390,518,37,Master,Life Sciences,Male,Single
+391,520,43,Bachelor,Life Sciences,Male,Divorced
+392,521,40,Bachelor,Medical,Female,Married
+393,522,54,College,Medical,Male,Married
+394,523,34,Master,Marketing,Female,Married
+395,524,31,College,Medical,Female,Married
+396,525,43,Bachelor,Medical,Male,Married
+397,526,43,Master,Other,Female,Divorced
+398,527,25,College,Life Sciences,Female,Single
+399,529,37,Doctor,Medical,Female,Married
+400,530,31,College,Life Sciences,Male,Married
+401,531,39,Below College,Life Sciences,Male,Divorced
+402,532,56,Bachelor,Life Sciences,Female,Married
+403,533,30,Bachelor,Technical Degree,Female,Single
+404,534,41,Bachelor,Marketing,Male,Married
+405,536,28,College,Medical,Male,Divorced
+406,538,25,Bachelor,Medical,Male,Married
+407,543,52,Bachelor,Medical,Male,Married
+408,544,45,College,Life Sciences,Male,Married
+409,546,52,College,Life Sciences,Female,Married
+410,547,42,College,Life Sciences,Female,Divorced
+411,548,30,Bachelor,Life Sciences,Female,Single
+412,549,60,Bachelor,Life Sciences,Female,Married
+413,550,46,Bachelor,Medical,Female,Divorced
+414,551,42,Master,Technical Degree,Female,Married
+415,554,24,Below College,Technical Degree,Female,Single
+416,555,34,College,Marketing,Female,Divorced
+417,556,38,College,Life Sciences,Male,Married
+418,558,40,Master,Life Sciences,Female,Married
+419,560,26,Bachelor,Life Sciences,Female,Divorced
+420,562,30,Bachelor,Life Sciences,Male,Married
+421,564,29,Master,Medical,Male,Married
+422,565,29,Doctor,Technical Degree,Female,Married
+423,566,19,College,Technical Degree,Male,Single
+424,567,30,Master,Other,Female,Married
+425,568,57,Bachelor,Marketing,Male,Divorced
+426,569,50,Master,Life Sciences,Male,Married
+427,571,30,Bachelor,Medical,Female,Single
+428,573,60,Bachelor,Marketing,Female,Married
+429,574,47,College,Medical,Female,Divorced
+430,575,46,Bachelor,Life Sciences,Male,Married
+431,577,35,Bachelor,Life Sciences,Male,Single
+432,578,54,Master,Life Sciences,Female,Single
+433,579,34,Master,Life Sciences,Male,Divorced
+434,580,46,Bachelor,Marketing,Female,Married
+435,581,31,Below College,Life Sciences,Male,Divorced
+436,582,33,Below College,Medical,Male,Married
+437,584,33,Below College,Medical,Male,Divorced
+438,585,30,Below College,Marketing,Male,Single
+439,586,35,Bachelor,Life Sciences,Male,Married
+440,587,31,Bachelor,Life Sciences,Male,Married
+441,590,34,Bachelor,Human Resources,Female,Divorced
+442,591,42,College,Other,Male,Married
+443,592,36,Master,Medical,Male,Single
+444,593,22,Below College,Technical Degree,Male,Single
+445,595,48,Doctor,Marketing,Female,Married
+446,597,55,Doctor,Life Sciences,Female,Single
+447,599,41,College,Life Sciences,Male,Single
+448,600,35,Bachelor,Marketing,Male,Married
+449,601,40,Bachelor,Life Sciences,Female,Single
+450,602,39,Below College,Life Sciences,Female,Married
+451,604,31,Below College,Life Sciences,Male,Single
+452,605,42,Bachelor,Medical,Male,Married
+453,606,45,Bachelor,Other,Male,Married
+454,608,26,Master,Life Sciences,Female,Divorced
+455,611,29,Bachelor,Technical Degree,Male,Divorced
+456,612,33,Doctor,Medical,Female,Divorced
+457,613,31,Bachelor,Life Sciences,Male,Divorced
+458,614,18,Bachelor,Marketing,Male,Single
+459,615,40,Bachelor,Other,Male,Divorced
+460,616,41,Master,Other,Female,Single
+461,618,26,College,Medical,Male,Divorced
+462,620,35,Bachelor,Medical,Female,Single
+463,621,34,Master,Life Sciences,Male,Single
+464,622,26,Bachelor,Technical Degree,Male,Single
+465,623,37,Bachelor,Technical Degree,Female,Single
+466,624,46,Below College,Medical,Female,Married
+467,625,41,Doctor,Life Sciences,Female,Married
+468,626,37,Master,Medical,Male,Divorced
+469,630,52,College,Technical Degree,Male,Divorced
+470,631,32,Master,Other,Male,Married
+471,632,24,Bachelor,Medical,Male,Married
+472,634,38,Bachelor,Medical,Female,Married
+473,635,37,Master,Life Sciences,Female,Married
+474,638,49,Master,Life Sciences,Male,Divorced
+475,639,24,Bachelor,Medical,Male,Married
+476,641,26,College,Marketing,Male,Married
+477,643,24,College,Other,Male,Married
+478,644,50,Bachelor,Medical,Male,Married
+479,645,25,Below College,Medical,Male,Married
+480,647,24,Bachelor,Life Sciences,Female,Married
+481,648,30,Master,Life Sciences,Male,Married
+482,649,34,College,Life Sciences,Male,Married
+483,650,31,Master,Medical,Male,Divorced
+484,652,35,College,Other,Male,Single
+485,653,31,Master,Medical,Male,Divorced
+486,655,27,Master,Medical,Female,Divorced
+487,656,37,Bachelor,Marketing,Male,Married
+488,657,20,Bachelor,Life Sciences,Female,Single
+489,659,42,Master,Life Sciences,Female,Married
+490,661,43,Master,Other,Male,Divorced
+491,662,38,Below College,Life Sciences,Female,Single
+492,663,43,Doctor,Medical,Male,Divorced
+493,664,48,Master,Life Sciences,Female,Married
+494,665,44,Master,Life Sciences,Female,Single
+495,666,34,Bachelor,Technical Degree,Female,Divorced
+496,667,27,Below College,Marketing,Male,Divorced
+497,669,21,Below College,Technical Degree,Male,Single
+498,671,44,Master,Other,Male,Married
+499,675,22,Below College,Medical,Male,Married
+500,677,33,Master,Marketing,Male,Divorced
+501,679,32,Master,Life Sciences,Female,Married
+502,680,30,Bachelor,Medical,Female,Divorced
+503,682,53,Below College,Medical,Female,Single
+504,683,34,Doctor,Life Sciences,Male,Married
+505,684,45,Master,Life Sciences,Female,Married
+506,686,26,Bachelor,Life Sciences,Female,Married
+507,689,37,Bachelor,Other,Male,Married
+508,690,29,College,Medical,Female,Married
+509,691,35,Master,Life Sciences,Male,Single
+510,692,33,Bachelor,Life Sciences,Male,Divorced
+511,698,54,Master,Medical,Male,Married
+512,699,36,College,Medical,Male,Divorced
+513,700,27,Master,Medical,Male,Single
+514,701,20,Below College,Medical,Male,Single
+515,702,33,Bachelor,Life Sciences,Male,Single
+516,704,35,Bachelor,Life Sciences,Male,Married
+517,705,23,Bachelor,Medical,Male,Married
+518,707,25,Bachelor,Life Sciences,Male,Married
+519,709,38,Master,Marketing,Female,Single
+520,710,29,Master,Life Sciences,Male,Divorced
+521,712,48,Below College,Marketing,Male,Married
+522,714,27,Below College,Medical,Female,Divorced
+523,715,37,College,Life Sciences,Male,Single
+524,716,50,Below College,Medical,Male,Married
+525,717,34,Bachelor,Medical,Female,Single
+526,720,24,College,Life Sciences,Female,Single
+527,721,39,Master,Technical Degree,Female,Single
+528,722,32,Bachelor,Marketing,Male,Single
+529,723,50,College,Technical Degree,Male,Married
+530,724,38,Master,Life Sciences,Female,Single
+531,725,27,College,Life Sciences,Female,Married
+532,727,32,College,Life Sciences,Female,Single
+533,728,47,Master,Marketing,Male,Single
+534,729,40,Master,Life Sciences,Male,Married
+535,730,53,Bachelor,Life Sciences,Male,Married
+536,731,41,Master,Human Resources,Male,Divorced
+537,732,60,Master,Marketing,Male,Single
+538,733,27,College,Life Sciences,Male,Divorced
+539,734,41,Bachelor,Human Resources,Male,Married
+540,738,50,Master,Marketing,Male,Married
+541,741,28,College,Life Sciences,Female,Single
+542,742,36,Bachelor,Life Sciences,Female,Married
+543,743,38,Bachelor,Life Sciences,Female,Single
+544,744,44,Bachelor,Medical,Male,Single
+545,746,47,Bachelor,Medical,Female,Divorced
+546,747,30,Doctor,Marketing,Male,Divorced
+547,749,29,Bachelor,Life Sciences,Male,Single
+548,752,42,Bachelor,Medical,Male,Divorced
+549,754,43,Bachelor,Life Sciences,Male,Married
+550,757,34,College,Medical,Female,Single
+551,758,23,Below College,Medical,Male,Married
+552,760,39,Bachelor,Human Resources,Female,Married
+553,762,56,Bachelor,Medical,Male,Married
+554,763,40,Below College,Medical,Female,Single
+555,764,27,Bachelor,Medical,Female,Single
+556,766,29,Bachelor,Marketing,Male,Divorced
+557,769,53,Bachelor,Life Sciences,Male,Single
+558,771,35,Master,Life Sciences,Female,Divorced
+559,772,32,Master,Life Sciences,Male,Married
+560,773,38,Doctor,Medical,Male,Married
+561,775,34,Doctor,Life Sciences,Female,Divorced
+562,776,52,Master,Marketing,Male,Married
+563,780,33,Master,Other,Male,Single
+564,781,25,Below College,Medical,Female,Single
+565,783,45,College,Technical Degree,Male,Single
+566,784,23,Below College,Medical,Male,Single
+567,785,47,College,Life Sciences,Female,Single
+568,786,34,Bachelor,Other,Male,Single
+569,787,55,Bachelor,Medical,Male,Married
+570,789,36,Master,Life Sciences,Male,Single
+571,791,52,Master,Medical,Male,Married
+572,792,26,College,Life Sciences,Female,Divorced
+573,793,29,Bachelor,Medical,Female,Married
+574,796,26,Bachelor,Technical Degree,Male,Single
+575,797,34,Master,Life Sciences,Female,Single
+576,799,54,Master,Medical,Female,Divorced
+577,800,27,Below College,Marketing,Male,Married
+578,802,37,Below College,Life Sciences,Female,Divorced
+579,803,38,Master,Life Sciences,Female,Single
+580,804,34,Master,Medical,Female,Single
+581,805,35,Master,Life Sciences,Female,Married
+582,806,30,Bachelor,Life Sciences,Male,Married
+583,807,40,College,Medical,Female,Married
+584,808,34,College,Life Sciences,Female,Married
+585,809,42,Bachelor,Life Sciences,Male,Divorced
+586,811,23,Bachelor,Life Sciences,Male,Married
+587,812,24,Bachelor,Life Sciences,Male,Divorced
+588,813,52,Master,Life Sciences,Female,Married
+589,815,50,Bachelor,Medical,Male,Married
+590,816,29,College,Life Sciences,Female,Married
+591,817,33,Bachelor,Medical,Male,Married
+592,819,33,Bachelor,Marketing,Female,Single
+593,820,47,College,Other,Female,Married
+594,823,36,Bachelor,Other,Female,Married
+595,824,29,College,Life Sciences,Male,Married
+596,825,58,Master,Life Sciences,Male,Single
+597,826,35,Master,Life Sciences,Female,Single
+598,827,42,College,Life Sciences,Female,Married
+599,828,28,Master,Medical,Male,Single
+600,829,36,Bachelor,Human Resources,Male,Married
+601,830,32,Bachelor,Life Sciences,Female,Married
+602,832,40,Master,Medical,Male,Single
+603,833,30,Bachelor,Medical,Female,Single
+604,834,45,Bachelor,Life Sciences,Female,Single
+605,836,42,Bachelor,Life Sciences,Male,Married
+606,837,38,Bachelor,Life Sciences,Male,Divorced
+607,838,34,Master,Life Sciences,Female,Single
+608,840,49,Bachelor,Marketing,Female,Married
+609,842,55,Below College,Medical,Male,Single
+610,843,43,College,Life Sciences,Male,Married
+611,844,27,Below College,Technical Degree,Male,Divorced
+612,845,35,Bachelor,Other,Male,Single
+613,846,28,Master,Marketing,Female,Married
+614,847,34,College,Human Resources,Male,Married
+615,848,26,College,Medical,Female,Married
+616,850,27,Bachelor,Medical,Male,Married
+617,851,51,Master,Marketing,Female,Married
+618,852,44,Bachelor,Medical,Male,Single
+619,854,25,Below College,Medical,Male,Single
+620,855,33,Bachelor,Medical,Male,Divorced
+621,856,35,Below College,Medical,Female,Single
+622,857,36,College,Life Sciences,Male,Married
+623,859,32,Master,Life Sciences,Male,Divorced
+624,861,30,Master,Life Sciences,Male,Divorced
+625,862,53,College,Marketing,Female,Married
+626,864,45,Bachelor,Marketing,Male,Divorced
+627,865,32,College,Medical,Female,Married
+628,867,52,Master,Medical,Female,Married
+629,868,37,Master,Marketing,Male,Divorced
+630,869,28,College,Medical,Male,Divorced
+631,872,22,College,Life Sciences,Male,Married
+632,874,44,Master,Life Sciences,Male,Married
+633,875,42,Below College,Medical,Male,Single
+634,878,36,Bachelor,Life Sciences,Male,Married
+635,879,25,Below College,Other,Male,Married
+636,880,35,Bachelor,Life Sciences,Female,Married
+637,881,35,Master,Life Sciences,Female,Divorced
+638,882,32,Bachelor,Life Sciences,Male,Divorced
+639,885,25,Below College,Marketing,Male,Married
+640,887,49,Bachelor,Technical Degree,Female,Married
+641,888,24,Below College,Life Sciences,Male,Married
+642,889,32,College,Life Sciences,Male,Married
+643,893,38,Bachelor,Marketing,Male,Married
+644,894,42,Bachelor,Life Sciences,Female,Married
+645,895,31,Master,Life Sciences,Male,Married
+646,896,29,Bachelor,Medical,Female,Divorced
+647,897,53,Bachelor,Marketing,Male,Married
+648,899,35,Bachelor,Technical Degree,Male,Married
+649,900,37,College,Medical,Female,Married
+650,901,53,Master,Life Sciences,Female,Single
+651,902,43,Bachelor,Life Sciences,Female,Married
+652,903,47,College,Marketing,Female,Married
+653,904,37,College,Medical,Male,Single
+654,905,50,Master,Life Sciences,Male,Divorced
+655,909,39,Bachelor,Life Sciences,Female,Married
+656,910,33,College,Human Resources,Male,Divorced
+657,911,32,Master,Life Sciences,Male,Single
+658,912,29,Below College,Medical,Female,Divorced
+659,913,44,College,Life Sciences,Male,Married
+660,916,28,Master,Medical,Male,Single
+661,918,58,Below College,Life Sciences,Male,Divorced
+662,920,43,Bachelor,Life Sciences,Female,Divorced
+663,922,20,Bachelor,Medical,Female,Single
+664,923,21,Below College,Other,Female,Single
+665,924,36,Below College,Life Sciences,Male,Married
+666,925,47,Master,Life Sciences,Female,Single
+667,926,22,Below College,Life Sciences,Female,Married
+668,927,41,Master,Life Sciences,Female,Divorced
+669,930,28,Bachelor,Medical,Female,Divorced
+670,932,39,Bachelor,Medical,Male,Married
+671,933,27,Bachelor,Life Sciences,Female,Single
+672,934,34,Bachelor,Life Sciences,Male,Divorced
+673,936,42,College,Medical,Female,Single
+674,939,33,Master,Other,Male,Single
+675,940,58,Bachelor,Technical Degree,Female,Divorced
+676,941,31,Master,Life Sciences,Male,Married
+677,942,35,Below College,Life Sciences,Female,Married
+678,944,49,College,Other,Female,Married
+679,945,48,Master,Medical,Male,Married
+680,947,31,College,Marketing,Female,Married
+681,949,36,Master,Other,Male,Single
+682,950,38,Bachelor,Technical Degree,Female,Married
+683,951,32,Bachelor,Life Sciences,Female,Married
+684,952,25,College,Marketing,Male,Married
+685,954,40,Master,Marketing,Male,Divorced
+686,956,26,Bachelor,Medical,Male,Single
+687,957,41,Bachelor,Medical,Male,Single
+688,958,36,Master,Medical,Male,Single
+689,959,19,Bachelor,Other,Male,Single
+690,960,20,Bachelor,Technical Degree,Male,Single
+691,961,31,Bachelor,Medical,Female,Married
+692,964,40,Master,Medical,Male,Divorced
+693,966,32,Master,Medical,Female,Married
+694,967,36,Below College,Life Sciences,Male,Married
+695,969,33,Bachelor,Life Sciences,Female,Single
+696,970,37,Master,Life Sciences,Male,Married
+697,972,45,College,Life Sciences,Male,Married
+698,974,29,Bachelor,Technical Degree,Female,Married
+699,975,35,Bachelor,Medical,Female,Married
+700,976,52,College,Life Sciences,Male,Married
+701,977,58,Bachelor,Technical Degree,Male,Single
+702,981,53,College,Medical,Male,Divorced
+703,982,30,College,Other,Male,Divorced
+704,983,38,Bachelor,Technical Degree,Female,Single
+705,984,35,Master,Life Sciences,Male,Divorced
+706,985,39,Doctor,Life Sciences,Male,Single
+707,986,40,Bachelor,Life Sciences,Female,Single
+708,987,47,Master,Medical,Male,Divorced
+709,990,36,Master,Technical Degree,Male,Divorced
+710,991,31,College,Medical,Male,Single
+711,992,33,Bachelor,Life Sciences,Male,Single
+712,994,29,Bachelor,Life Sciences,Female,Single
+713,995,33,Below College,Life Sciences,Female,Single
+714,996,45,Master,Medical,Female,Divorced
+715,997,50,College,Medical,Male,Divorced
+716,998,33,Master,Other,Female,Married
+717,999,41,Bachelor,Medical,Male,Divorced
+718,1001,27,Master,Technical Degree,Female,Married
+719,1002,45,College,Life Sciences,Male,Married
+720,1003,47,College,Life Sciences,Female,Single
+721,1004,30,Bachelor,Life Sciences,Female,Married
+722,1005,50,Bachelor,Life Sciences,Male,Married
+723,1006,38,Below College,Medical,Male,Married
+724,1007,46,College,Medical,Male,Divorced
+725,1009,24,Below College,Medical,Female,Divorced
+726,1010,35,Master,Other,Male,Divorced
+727,1011,31,Below College,Life Sciences,Female,Married
+728,1012,18,College,Life Sciences,Male,Single
+729,1013,54,Bachelor,Technical Degree,Female,Married
+730,1014,35,Master,Medical,Female,Divorced
+731,1015,30,College,Life Sciences,Female,Married
+732,1016,20,Bachelor,Medical,Female,Single
+733,1017,30,Bachelor,Medical,Female,Single
+734,1018,26,College,Medical,Male,Married
+735,1019,22,Below College,Life Sciences,Male,Married
+736,1022,48,Bachelor,Life Sciences,Male,Single
+737,1024,48,Master,Life Sciences,Male,Single
+738,1025,41,College,Medical,Female,Single
+739,1026,39,Below College,Life Sciences,Female,Married
+740,1027,27,Master,Life Sciences,Female,Married
+741,1028,35,Bachelor,Other,Male,Divorced
+742,1029,42,College,Marketing,Male,Married
+743,1030,50,Bachelor,Life Sciences,Male,Married
+744,1032,59,Bachelor,Life Sciences,Female,Single
+745,1033,37,College,Medical,Female,Married
+746,1034,55,Master,Medical,Male,Married
+747,1035,41,Below College,Life Sciences,Female,Divorced
+748,1036,38,Master,Life Sciences,Male,Single
+749,1037,26,College,Medical,Male,Single
+750,1038,52,Below College,Marketing,Female,Married
+751,1039,44,Bachelor,Medical,Female,Married
+752,1040,50,Bachelor,Life Sciences,Female,Married
+753,1042,36,Master,Life Sciences,Female,Single
+754,1043,39,Bachelor,Medical,Female,Single
+755,1044,33,Below College,Life Sciences,Female,Single
+756,1045,45,College,Life Sciences,Female,Married
+757,1046,32,Master,Medical,Female,Single
+758,1047,34,Master,Marketing,Male,Divorced
+759,1048,59,College,Technical Degree,Male,Married
+760,1049,45,Master,Medical,Male,Single
+761,1050,53,Bachelor,Marketing,Female,Married
+762,1052,36,Bachelor,Other,Male,Divorced
+763,1053,26,Bachelor,Life Sciences,Male,Married
+764,1055,34,Master,Life Sciences,Female,Married
+765,1056,28,Below College,Medical,Male,Married
+766,1060,38,Master,Other,Male,Married
+767,1061,50,Master,Medical,Male,Married
+768,1062,37,Bachelor,Other,Female,Single
+769,1066,40,Bachelor,Marketing,Male,Married
+770,1068,26,Below College,Medical,Female,Divorced
+771,1069,46,Master,Medical,Male,Divorced
+772,1070,54,Master,Life Sciences,Female,Married
+773,1071,56,Bachelor,Medical,Female,Married
+774,1073,36,Doctor,Medical,Female,Single
+775,1074,55,Below College,Medical,Male,Single
+776,1076,43,Bachelor,Medical,Male,Divorced
+777,1077,20,Bachelor,Marketing,Female,Single
+778,1079,21,Bachelor,Life Sciences,Female,Single
+779,1080,46,Master,Life Sciences,Female,Divorced
+780,1081,51,Master,Life Sciences,Male,Married
+781,1082,28,College,Technical Degree,Male,Single
+782,1083,26,College,Medical,Male,Married
+783,1084,30,Bachelor,Other,Male,Married
+784,1085,41,College,Technical Degree,Female,Married
+785,1088,38,Below College,Life Sciences,Female,Married
+786,1092,40,Master,Technical Degree,Male,Married
+787,1094,27,Doctor,Life Sciences,Male,Married
+788,1096,55,Below College,Life Sciences,Male,Married
+789,1097,28,Bachelor,Other,Female,Single
+790,1098,44,College,Medical,Male,Married
+791,1099,33,Bachelor,Life Sciences,Male,Divorced
+792,1100,35,Bachelor,Technical Degree,Male,Single
+793,1101,33,Master,Medical,Female,Single
+794,1102,28,College,Life Sciences,Male,Divorced
+795,1103,34,Below College,Life Sciences,Male,Single
+796,1105,37,Master,Life Sciences,Female,Divorced
+797,1106,25,Below College,Technical Degree,Male,Married
+798,1107,26,Bachelor,Medical,Male,Divorced
+799,1108,33,Bachelor,Medical,Male,Single
+800,1109,42,College,Medical,Male,Married
+801,1111,28,Bachelor,Medical,Male,Divorced
+802,1113,50,Master,Other,Male,Single
+803,1114,33,Bachelor,Life Sciences,Female,Married
+804,1115,34,Master,Life Sciences,Male,Married
+805,1116,48,Master,Medical,Male,Single
+806,1117,45,Master,Life Sciences,Female,Married
+807,1118,52,Master,Life Sciences,Male,Single
+808,1119,38,Master,Marketing,Male,Divorced
+809,1120,29,Master,Life Sciences,Female,Divorced
+810,1121,28,Bachelor,Medical,Female,Divorced
+811,1124,46,Below College,Marketing,Male,Married
+812,1125,38,College,Marketing,Male,Single
+813,1126,43,Bachelor,Life Sciences,Female,Married
+814,1127,39,Bachelor,Life Sciences,Male,Divorced
+815,1128,40,Bachelor,Medical,Male,Single
+816,1131,21,Below College,Technical Degree,Female,Single
+817,1132,39,Bachelor,Life Sciences,Male,Single
+818,1133,36,Master,Life Sciences,Male,Single
+819,1135,31,Bachelor,Life Sciences,Male,Married
+820,1136,28,Below College,Life Sciences,Male,Married
+821,1137,35,College,Marketing,Male,Divorced
+822,1138,49,Master,Technical Degree,Male,Married
+823,1140,34,College,Life Sciences,Male,Single
+824,1143,29,Bachelor,Life Sciences,Female,Divorced
+825,1148,42,Bachelor,Medical,Male,Single
+826,1150,29,Below College,Medical,Male,Married
+827,1152,38,Bachelor,Human Resources,Male,Married
+828,1154,28,Bachelor,Life Sciences,Male,Divorced
+829,1156,18,Below College,Medical,Male,Single
+830,1157,33,Master,Marketing,Female,Single
+831,1158,41,Master,Life Sciences,Male,Married
+832,1160,31,Bachelor,Medical,Male,Married
+833,1161,37,College,Medical,Female,Divorced
+834,1162,27,Bachelor,Life Sciences,Male,Married
+835,1163,34,Below College,Life Sciences,Female,Married
+836,1164,35,Master,Technical Degree,Male,Single
+837,1165,29,Below College,Life Sciences,Female,Married
+838,1166,40,Master,Medical,Female,Single
+839,1167,42,Bachelor,Life Sciences,Male,Single
+840,1171,42,Master,Marketing,Male,Single
+841,1172,35,Master,Medical,Male,Married
+842,1173,24,Bachelor,Medical,Male,Single
+843,1175,28,Below College,Life Sciences,Female,Married
+844,1177,26,Master,Medical,Male,Married
+845,1179,30,Bachelor,Marketing,Male,Married
+846,1180,40,College,Medical,Female,Married
+847,1182,35,Bachelor,Life Sciences,Male,Divorced
+848,1184,34,Bachelor,Medical,Male,Single
+849,1185,35,Master,Other,Male,Married
+850,1188,43,Bachelor,Marketing,Female,Single
+851,1190,32,Below College,Life Sciences,Female,Divorced
+852,1191,56,Master,Technical Degree,Female,Divorced
+853,1192,29,Below College,Medical,Female,Married
+854,1193,19,College,Life Sciences,Male,Single
+855,1195,45,Bachelor,Medical,Female,Married
+856,1196,37,Bachelor,Life Sciences,Female,Married
+857,1198,20,Bachelor,Life Sciences,Male,Single
+858,1200,44,Master,Life Sciences,Male,Single
+859,1201,53,College,Medical,Female,Divorced
+860,1202,29,Below College,Life Sciences,Female,Married
+861,1203,22,Master,Life Sciences,Male,Married
+862,1204,46,Bachelor,Marketing,Female,Married
+863,1206,44,Bachelor,Life Sciences,Male,Single
+864,1207,33,Bachelor,Human Resources,Male,Married
+865,1210,41,College,Life Sciences,Male,Divorced
+866,1211,30,Master,Life Sciences,Male,Divorced
+867,1212,40,Master,Medical,Male,Married
+868,1215,50,Bachelor,Medical,Female,Married
+869,1216,28,Master,Medical,Male,Married
+870,1217,46,College,Life Sciences,Male,Married
+871,1218,35,Master,Life Sciences,Male,Married
+872,1219,24,College,Life Sciences,Female,Married
+873,1220,33,Bachelor,Medical,Female,Married
+874,1221,36,Master,Life Sciences,Male,Divorced
+875,1224,30,Master,Life Sciences,Male,Divorced
+876,1225,44,Master,Other,Male,Single
+877,1226,20,Bachelor,Marketing,Male,Single
+878,1228,46,Master,Technical Degree,Male,Divorced
+879,1231,42,Doctor,Medical,Male,Married
+880,1233,60,Master,Marketing,Male,Divorced
+881,1234,32,Bachelor,Other,Female,Married
+882,1235,32,College,Life Sciences,Female,Single
+883,1237,36,Bachelor,Technical Degree,Female,Divorced
+884,1238,33,Bachelor,Medical,Male,Married
+885,1239,40,Bachelor,Technical Degree,Female,Divorced
+886,1240,25,Master,Life Sciences,Male,Single
+887,1241,30,Bachelor,Medical,Male,Married
+888,1242,42,Doctor,Medical,Female,Married
+889,1243,35,College,Marketing,Female,Married
+890,1244,27,Bachelor,Life Sciences,Male,Married
+891,1245,54,Master,Life Sciences,Female,Divorced
+892,1246,44,Below College,Life Sciences,Female,Married
+893,1248,19,Bachelor,Medical,Female,Single
+894,1249,29,Bachelor,Life Sciences,Female,Divorced
+895,1250,54,Bachelor,Life Sciences,Male,Married
+896,1251,31,College,Medical,Male,Married
+897,1252,31,Bachelor,Medical,Female,Single
+898,1254,59,Bachelor,Life Sciences,Female,Single
+899,1255,43,Bachelor,Life Sciences,Male,Married
+900,1256,49,College,Medical,Male,Married
+901,1257,36,Bachelor,Technical Degree,Male,Married
+902,1258,48,College,Technical Degree,Male,Single
+903,1259,27,College,Life Sciences,Male,Divorced
+904,1260,29,Bachelor,Life Sciences,Male,Divorced
+905,1263,48,Bachelor,Life Sciences,Male,Single
+906,1264,29,Bachelor,Life Sciences,Female,Divorced
+907,1265,34,Bachelor,Technical Degree,Female,Married
+908,1267,44,Bachelor,Marketing,Male,Married
+909,1268,33,Doctor,Marketing,Male,Divorced
+910,1269,19,Bachelor,Life Sciences,Female,Single
+911,1270,23,College,Life Sciences,Male,Married
+912,1273,25,Below College,Life Sciences,Male,Single
+913,1275,26,College,Life Sciences,Male,Single
+914,1277,45,Bachelor,Marketing,Female,Single
+915,1278,55,Below College,Medical,Male,Divorced
+916,1279,21,College,Life Sciences,Female,Single
+917,1280,46,College,Marketing,Female,Married
+918,1281,34,Bachelor,Marketing,Female,Single
+919,1282,51,Bachelor,Life Sciences,Male,Divorced
+920,1283,59,Master,Medical,Male,Single
+921,1285,34,Bachelor,Medical,Female,Divorced
+922,1286,28,Master,Medical,Male,Single
+923,1288,44,College,Life Sciences,Male,Divorced
+924,1289,34,Bachelor,Life Sciences,Male,Married
+925,1291,35,Below College,Life Sciences,Male,Married
+926,1292,42,Master,Medical,Female,Married
+927,1293,43,Master,Marketing,Female,Single
+928,1294,36,Master,Life Sciences,Female,Single
+929,1295,44,Bachelor,Medical,Female,Married
+930,1296,28,Bachelor,Life Sciences,Male,Married
+931,1297,51,College,Medical,Female,Single
+932,1298,30,College,Medical,Female,Single
+933,1299,29,Bachelor,Technical Degree,Female,Divorced
+934,1301,28,Bachelor,Technical Degree,Male,Single
+935,1303,25,Bachelor,Medical,Female,Single
+936,1304,32,Bachelor,Medical,Male,Married
+937,1306,45,Bachelor,Medical,Female,Single
+938,1307,39,Master,Medical,Female,Divorced
+939,1308,58,Master,Life Sciences,Male,Divorced
+940,1309,32,College,Life Sciences,Male,Married
+941,1310,39,Bachelor,Medical,Male,Single
+942,1311,30,Bachelor,Technical Degree,Female,Married
+943,1312,36,Master,Technical Degree,Female,Married
+944,1314,46,College,Life Sciences,Female,Single
+945,1315,28,Bachelor,Life Sciences,Female,Married
+946,1317,50,Bachelor,Life Sciences,Female,Married
+947,1318,40,Master,Marketing,Male,Single
+948,1319,52,Bachelor,Life Sciences,Male,Single
+949,1321,30,Master,Medical,Female,Married
+950,1322,39,College,Life Sciences,Male,Single
+951,1324,31,Master,Life Sciences,Female,Divorced
+952,1329,41,College,Medical,Male,Single
+953,1331,31,Bachelor,Life Sciences,Female,Single
+954,1333,44,Bachelor,Life Sciences,Male,Married
+955,1334,42,Below College,Life Sciences,Male,Married
+956,1336,55,College,Medical,Female,Married
+957,1338,56,Master,Life Sciences,Male,Single
+958,1340,40,College,Life Sciences,Male,Divorced
+959,1344,34,Bachelor,Life Sciences,Male,Divorced
+960,1346,40,Bachelor,Life Sciences,Male,Single
+961,1349,41,Bachelor,Marketing,Female,Divorced
+962,1350,35,Master,Life Sciences,Male,Single
+963,1352,51,Bachelor,Life Sciences,Male,Divorced
+964,1355,38,College,Life Sciences,Female,Divorced
+965,1356,34,College,Medical,Female,Single
+966,1358,25,Below College,Medical,Male,Married
+967,1360,58,Master,Medical,Female,Married
+968,1361,40,Master,Life Sciences,Male,Married
+969,1362,36,Bachelor,Marketing,Female,Married
+970,1363,48,Bachelor,Life Sciences,Male,Single
+971,1364,27,Bachelor,Medical,Female,Married
+972,1367,51,College,Technical Degree,Female,Single
+973,1368,18,Bachelor,Life Sciences,Female,Single
+974,1369,35,Bachelor,Medical,Female,Married
+975,1371,27,Below College,Life Sciences,Male,Single
+976,1372,55,Master,Marketing,Male,Single
+977,1373,56,Bachelor,Life Sciences,Male,Married
+978,1374,34,Below College,Technical Degree,Female,Divorced
+979,1375,40,Below College,Medical,Female,Divorced
+980,1377,34,Bachelor,Medical,Male,Married
+981,1379,31,Bachelor,Life Sciences,Female,Single
+982,1380,35,Master,Marketing,Female,Married
+983,1382,38,Bachelor,Life Sciences,Male,Divorced
+984,1383,34,Master,Technical Degree,Female,Single
+985,1387,28,Bachelor,Life Sciences,Male,Married
+986,1389,31,Master,Medical,Male,Married
+987,1390,39,Master,Life Sciences,Male,Married
+988,1391,51,Bachelor,Marketing,Male,Married
+989,1392,41,Bachelor,Life Sciences,Female,Divorced
+990,1394,37,Below College,Life Sciences,Male,Married
+991,1395,33,Below College,Life Sciences,Male,Married
+992,1396,32,Below College,Marketing,Male,Married
+993,1397,39,College,Life Sciences,Male,Married
+994,1399,25,Below College,Life Sciences,Male,Married
+995,1401,52,College,Medical,Female,Married
+996,1402,43,Bachelor,Medical,Female,Single
+997,1403,27,Bachelor,Marketing,Female,Married
+998,1405,27,Master,Life Sciences,Female,Single
+999,1407,26,Below College,Medical,Male,Single
+1000,1408,42,Bachelor,Human Resources,Female,Married
+1001,1409,52,Master,Other,Female,Married
+1002,1411,37,Bachelor,Medical,Female,Single
+1003,1412,35,College,Life Sciences,Male,Single
+1004,1415,25,Bachelor,Technical Degree,Male,Married
+1005,1417,26,Bachelor,Other,Male,Single
+1006,1419,29,Bachelor,Other,Male,Single
+1007,1420,49,College,Life Sciences,Male,Single
+1008,1421,29,Below College,Other,Female,Single
+1009,1422,54,Bachelor,Medical,Female,Single
+1010,1423,58,Bachelor,Medical,Female,Married
+1011,1424,55,Master,Medical,Male,Divorced
+1012,1425,36,Master,Marketing,Female,Single
+1013,1427,31,Master,Life Sciences,Female,Single
+1014,1428,30,Master,Marketing,Female,Divorced
+1015,1430,31,Doctor,Life Sciences,Female,Single
+1016,1431,34,Master,Other,Male,Divorced
+1017,1433,31,Bachelor,Life Sciences,Female,Single
+1018,1434,27,Below College,Life Sciences,Male,Married
+1019,1435,36,Master,Life Sciences,Male,Single
+1020,1436,36,Master,Marketing,Female,Married
+1021,1438,47,Bachelor,Technical Degree,Male,Married
+1022,1439,25,College,Life Sciences,Male,Married
+1023,1440,37,College,Technical Degree,Male,Single
+1024,1441,56,College,Life Sciences,Female,Married
+1025,1443,47,Master,Medical,Female,Married
+1026,1445,24,Below College,Medical,Female,Married
+1027,1446,32,Doctor,Marketing,Male,Married
+1028,1447,34,Bachelor,Life Sciences,Female,Married
+1029,1448,41,Doctor,Medical,Male,Married
+1030,1449,40,Master,Other,Male,Divorced
+1031,1453,31,College,Life Sciences,Male,Divorced
+1032,1457,46,Bachelor,Marketing,Male,Divorced
+1033,1458,39,Bachelor,Life Sciences,Female,Single
+1034,1459,31,Doctor,Life Sciences,Female,Single
+1035,1460,45,Bachelor,Medical,Male,Divorced
+1036,1461,31,College,Medical,Female,Single
+1037,1464,31,Bachelor,Life Sciences,Male,Married
+1038,1465,45,Bachelor,Technical Degree,Male,Married
+1039,1466,48,Bachelor,Marketing,Male,Divorced
+1040,1467,34,Master,Technical Degree,Female,Married
+1041,1468,40,Below College,Medical,Male,Divorced
+1042,1469,28,Bachelor,Medical,Male,Single
+1043,1471,44,Bachelor,Life Sciences,Male,Single
+1044,1472,53,Bachelor,Medical,Male,Single
+1045,1473,49,Master,Technical Degree,Male,Married
+1046,1474,40,Bachelor,Medical,Male,Divorced
+1047,1475,44,Bachelor,Life Sciences,Male,Single
+1048,1477,33,Bachelor,Medical,Male,Married
+1049,1478,34,Bachelor,Other,Male,Single
+1050,1479,30,Below College,Life Sciences,Male,Married
+1051,1480,42,College,Medical,Female,Single
+1052,1481,44,Doctor,Marketing,Female,Married
+1053,1482,30,Bachelor,Technical Degree,Male,Divorced
+1054,1483,57,College,Life Sciences,Male,Married
+1055,1484,49,Master,Life Sciences,Male,Divorced
+1056,1485,34,Bachelor,Medical,Male,Divorced
+1057,1486,28,Bachelor,Technical Degree,Male,Married
+1058,1487,29,Bachelor,Technical Degree,Female,Single
+1059,1489,34,Master,Medical,Female,Single
+1060,1492,35,Below College,Life Sciences,Male,Married
+1061,1494,24,Bachelor,Medical,Male,Single
+1062,1495,24,College,Life Sciences,Female,Married
+1063,1496,44,Below College,Medical,Male,Single
+1064,1497,29,Bachelor,Life Sciences,Male,Divorced
+1065,1499,30,Bachelor,Life Sciences,Male,Divorced
+1066,1501,55,Master,Life Sciences,Male,Married
+1067,1502,33,Master,Medical,Female,Married
+1068,1503,47,Bachelor,Medical,Female,Married
+1069,1504,28,College,Medical,Male,Single
+1070,1506,28,Bachelor,Life Sciences,Male,Divorced
+1071,1507,28,Bachelor,Life Sciences,Male,Single
+1072,1509,49,College,Medical,Female,Married
+1073,1513,29,Below College,Life Sciences,Female,Married
+1074,1514,28,Below College,Life Sciences,Male,Married
+1075,1515,33,Doctor,Life Sciences,Male,Single
+1076,1516,32,Bachelor,Medical,Male,Single
+1077,1520,54,Master,Medical,Female,Divorced
+1078,1522,29,Master,Technical Degree,Male,Single
+1079,1523,44,Bachelor,Life Sciences,Male,Married
+1080,1525,39,Bachelor,Life Sciences,Female,Single
+1081,1527,46,Bachelor,Life Sciences,Female,Married
+1082,1529,35,Bachelor,Life Sciences,Female,Single
+1083,1533,23,Below College,Life Sciences,Male,Single
+1084,1534,40,Master,Life Sciences,Male,Single
+1085,1535,34,Bachelor,Technical Degree,Male,Married
+1086,1537,31,Bachelor,Life Sciences,Female,Single
+1087,1539,50,Doctor,Medical,Male,Single
+1088,1541,34,College,Technical Degree,Male,Married
+1089,1542,42,Bachelor,Medical,Male,Married
+1090,1543,37,Bachelor,Medical,Male,Married
+1091,1544,29,Below College,Other,Female,Married
+1092,1545,33,Bachelor,Life Sciences,Male,Single
+1093,1546,45,Bachelor,Technical Degree,Male,Married
+1094,1547,42,Bachelor,Life Sciences,Male,Married
+1095,1548,40,College,Medical,Male,Married
+1096,1549,33,Master,Life Sciences,Male,Married
+1097,1550,40,College,Medical,Male,Single
+1098,1551,24,College,Technical Degree,Male,Divorced
+1099,1552,40,College,Life Sciences,Male,Divorced
+1100,1553,45,Master,Technical Degree,Male,Divorced
+1101,1554,35,Master,Life Sciences,Female,Married
+1102,1555,32,College,Life Sciences,Female,Married
+1103,1556,36,Master,Life Sciences,Male,Single
+1104,1557,48,Master,Life Sciences,Female,Divorced
+1105,1558,29,Bachelor,Life Sciences,Male,Married
+1106,1560,33,Master,Life Sciences,Male,Married
+1107,1562,30,Bachelor,Life Sciences,Male,Married
+1108,1563,38,Master,Human Resources,Male,Married
+1109,1564,35,Bachelor,Medical,Male,Single
+1110,1568,30,Master,Technical Degree,Male,Married
+1111,1569,35,Bachelor,Life Sciences,Female,Divorced
+1112,1572,53,Doctor,Technical Degree,Female,Married
+1113,1573,38,Bachelor,Medical,Male,Married
+1114,1574,32,Master,Technical Degree,Male,Married
+1115,1576,48,Master,Other,Female,Married
+1116,1577,34,Master,Medical,Male,Single
+1117,1578,55,Doctor,Marketing,Male,Married
+1118,1580,34,Master,Life Sciences,Male,Married
+1119,1581,26,Bachelor,Life Sciences,Female,Married
+1120,1582,38,Bachelor,Life Sciences,Male,Married
+1121,1583,38,Bachelor,Life Sciences,Female,Single
+1122,1585,36,Master,Life Sciences,Female,Single
+1123,1586,29,Below College,Medical,Male,Single
+1124,1587,35,Master,Medical,Female,Single
+1125,1588,39,Bachelor,Medical,Male,Married
+1126,1590,29,Below College,Life Sciences,Male,Divorced
+1127,1591,50,Bachelor,Marketing,Male,Married
+1128,1592,23,Bachelor,Technical Degree,Male,Married
+1129,1594,36,Master,Life Sciences,Male,Married
+1130,1595,42,College,Other,Male,Single
+1131,1596,35,Bachelor,Life Sciences,Male,Married
+1132,1597,34,Master,Technical Degree,Male,Married
+1133,1598,40,College,Life Sciences,Female,Married
+1134,1599,43,Bachelor,Technical Degree,Male,Divorced
+1135,1601,35,College,Life Sciences,Male,Married
+1136,1602,46,Master,Life Sciences,Male,Single
+1137,1604,28,Bachelor,Medical,Male,Married
+1138,1605,22,College,Other,Female,Married
+1139,1606,50,Doctor,Medical,Male,Married
+1140,1607,32,Master,Other,Female,Married
+1141,1608,44,Bachelor,Medical,Female,Divorced
+1142,1609,30,Bachelor,Medical,Male,Married
+1143,1611,45,Doctor,Medical,Female,Single
+1144,1612,45,Bachelor,Marketing,Male,Married
+1145,1613,31,Master,Other,Male,Single
+1146,1614,36,Master,Life Sciences,Female,Married
+1147,1615,34,Master,Life Sciences,Male,Divorced
+1148,1617,49,Master,Life Sciences,Female,Married
+1149,1618,39,Doctor,Medical,Male,Married
+1150,1619,27,Bachelor,Other,Male,Divorced
+1151,1621,35,Doctor,Life Sciences,Male,Married
+1152,1622,28,Bachelor,Medical,Female,Divorced
+1153,1623,21,Below College,Medical,Male,Single
+1154,1624,18,College,Medical,Female,Single
+1155,1625,47,Master,Life Sciences,Female,Married
+1156,1627,39,College,Medical,Male,Divorced
+1157,1628,40,Bachelor,Life Sciences,Female,Married
+1158,1630,35,Master,Life Sciences,Female,Married
+1159,1631,37,Bachelor,Life Sciences,Male,Married
+1160,1633,39,Bachelor,Medical,Female,Single
+1161,1635,45,College,Other,Female,Divorced
+1162,1638,38,College,Medical,Female,Married
+1163,1639,35,Bachelor,Medical,Male,Married
+1164,1640,37,Bachelor,Medical,Female,Married
+1165,1641,40,Bachelor,Life Sciences,Female,Single
+1166,1642,44,Doctor,Human Resources,Male,Married
+1167,1644,48,Doctor,Medical,Male,Married
+1168,1645,35,College,Medical,Male,Divorced
+1169,1646,24,Below College,Technical Degree,Female,Single
+1170,1647,27,Bachelor,Medical,Female,Married
+1171,1648,27,Bachelor,Medical,Male,Single
+1172,1649,40,Bachelor,Life Sciences,Male,Single
+1173,1650,29,Bachelor,Medical,Male,Single
+1174,1651,36,Master,Life Sciences,Female,Married
+1175,1653,25,Below College,Life Sciences,Male,Divorced
+1176,1654,39,Bachelor,Medical,Male,Married
+1177,1655,49,Master,Other,Female,Married
+1178,1656,50,Doctor,Life Sciences,Female,Divorced
+1179,1657,20,Bachelor,Medical,Female,Single
+1180,1658,34,Bachelor,Life Sciences,Female,Divorced
+1181,1659,36,Bachelor,Life Sciences,Male,Single
+1182,1661,49,Below College,Life Sciences,Female,Married
+1183,1662,36,Master,Medical,Female,Married
+1184,1664,36,College,Life Sciences,Male,Divorced
+1185,1665,54,Doctor,Medical,Female,Married
+1186,1666,43,College,Life Sciences,Male,Married
+1187,1667,35,Master,Other,Male,Single
+1188,1668,38,Bachelor,Life Sciences,Male,Married
+1189,1669,29,Bachelor,Medical,Male,Divorced
+1190,1670,33,Master,Medical,Male,Divorced
+1191,1671,32,Bachelor,Medical,Male,Divorced
+1192,1673,31,Master,Life Sciences,Female,Married
+1193,1674,49,Bachelor,Medical,Female,Divorced
+1194,1675,38,Bachelor,Medical,Female,Single
+1195,1676,47,Master,Life Sciences,Female,Divorced
+1196,1677,49,Bachelor,Life Sciences,Male,Single
+1197,1678,41,College,Life Sciences,Male,Single
+1198,1680,20,Below College,Life Sciences,Male,Single
+1199,1681,33,Bachelor,Life Sciences,Female,Divorced
+1200,1682,36,Master,Life Sciences,Male,Married
+1201,1683,44,Bachelor,Life Sciences,Female,Divorced
+1202,1684,23,Below College,Medical,Male,Single
+1203,1687,38,College,Medical,Female,Married
+1204,1689,53,Master,Medical,Male,Married
+1205,1691,48,College,Medical,Female,Married
+1206,1692,32,Master,Life Sciences,Male,Single
+1207,1693,26,Bachelor,Medical,Male,Single
+1208,1694,55,Bachelor,Technical Degree,Male,Divorced
+1209,1696,34,College,Medical,Male,Married
+1210,1697,60,Master,Medical,Male,Divorced
+1211,1698,33,Bachelor,Medical,Male,Married
+1212,1700,37,Master,Medical,Male,Divorced
+1213,1701,34,Bachelor,Life Sciences,Female,Married
+1214,1702,23,Bachelor,Life Sciences,Male,Divorced
+1215,1703,44,Bachelor,Life Sciences,Female,Married
+1216,1704,35,Master,Medical,Male,Single
+1217,1706,43,Bachelor,Medical,Male,Married
+1218,1707,24,Bachelor,Medical,Male,Married
+1219,1708,41,Bachelor,Marketing,Male,Single
+1220,1709,29,Master,Medical,Female,Married
+1221,1710,36,Master,Life Sciences,Female,Single
+1222,1712,45,Below College,Life Sciences,Male,Married
+1223,1714,24,Below College,Human Resources,Male,Married
+1224,1716,47,Bachelor,Life Sciences,Male,Married
+1225,1718,26,Master,Medical,Male,Married
+1226,1719,45,College,Technical Degree,Female,Single
+1227,1720,32,Bachelor,Life Sciences,Male,Married
+1228,1721,31,Master,Life Sciences,Male,Married
+1229,1722,41,Bachelor,Human Resources,Male,Married
+1230,1724,40,College,Life Sciences,Female,Married
+1231,1725,24,Below College,Medical,Male,Divorced
+1232,1727,46,Master,Life Sciences,Male,Single
+1233,1728,35,Master,Life Sciences,Male,Married
+1234,1729,30,Below College,Life Sciences,Male,Married
+1235,1731,47,Master,Marketing,Male,Married
+1236,1732,46,Bachelor,Life Sciences,Male,Divorced
+1237,1733,36,Doctor,Marketing,Male,Divorced
+1238,1734,32,College,Life Sciences,Male,Single
+1239,1735,23,Below College,Medical,Female,Single
+1240,1736,31,Below College,Technical Degree,Female,Single
+1241,1737,39,Bachelor,Life Sciences,Male,Married
+1242,1739,32,Bachelor,Life Sciences,Male,Married
+1243,1740,40,Master,Medical,Male,Single
+1244,1744,45,Bachelor,Life Sciences,Female,Married
+1245,1745,30,Master,Technical Degree,Female,Single
+1246,1746,24,Bachelor,Medical,Male,Married
+1247,1747,30,Bachelor,Human Resources,Female,Divorced
+1248,1749,31,Bachelor,Technical Degree,Male,Married
+1249,1751,27,Bachelor,Medical,Female,Single
+1250,1752,29,Bachelor,Marketing,Female,Single
+1251,1753,29,Bachelor,Life Sciences,Male,Single
+1252,1754,30,College,Marketing,Male,Divorced
+1253,1755,34,Master,Medical,Male,Married
+1254,1756,33,Bachelor,Marketing,Female,Single
+1255,1757,49,Master,Marketing,Female,Single
+1256,1758,33,Bachelor,Life Sciences,Female,Single
+1257,1760,38,College,Medical,Female,Married
+1258,1761,31,Master,Marketing,Male,Married
+1259,1762,29,Bachelor,Technical Degree,Female,Divorced
+1260,1763,30,Bachelor,Life Sciences,Male,Married
+1261,1764,32,Master,Technical Degree,Male,Single
+1262,1766,38,Bachelor,Medical,Male,Married
+1263,1767,43,Bachelor,Technical Degree,Male,Married
+1264,1768,42,Bachelor,Medical,Male,Divorced
+1265,1770,55,Bachelor,Medical,Male,Married
+1266,1771,33,Bachelor,Technical Degree,Male,Divorced
+1267,1772,41,Master,Life Sciences,Male,Divorced
+1268,1774,34,Bachelor,Life Sciences,Male,Divorced
+1269,1775,53,Master,Medical,Female,Married
+1270,1778,43,Bachelor,Life Sciences,Male,Single
+1271,1779,34,College,Life Sciences,Female,Single
+1272,1780,21,Below College,Marketing,Male,Single
+1273,1782,38,College,Other,Female,Married
+1274,1783,22,Below College,Medical,Female,Married
+1275,1784,31,Master,Marketing,Female,Married
+1276,1786,51,Bachelor,Technical Degree,Female,Married
+1277,1787,37,College,Marketing,Male,Married
+1278,1789,46,Master,Medical,Male,Divorced
+1279,1790,36,Bachelor,Life Sciences,Male,Married
+1280,1792,44,College,Medical,Male,Divorced
+1281,1794,37,College,Other,Male,Divorced
+1282,1797,35,Bachelor,Life Sciences,Male,Single
+1283,1798,33,Master,Life Sciences,Male,Married
+1284,1799,28,Bachelor,Life Sciences,Male,Married
+1285,1800,39,Below College,Medical,Male,Single
+1286,1801,46,College,Life Sciences,Male,Single
+1287,1802,40,College,Life Sciences,Female,Married
+1288,1803,42,Bachelor,Medical,Male,Married
+1289,1804,35,College,Medical,Male,Divorced
+1290,1805,38,Bachelor,Human Resources,Male,Divorced
+1291,1807,34,Master,Life Sciences,Male,Married
+1292,1809,37,Master,Medical,Male,Single
+1293,1812,39,Bachelor,Life Sciences,Male,Divorced
+1294,1813,43,Bachelor,Life Sciences,Male,Single
+1295,1814,41,Bachelor,Life Sciences,Male,Single
+1296,1815,41,Below College,Marketing,Female,Divorced
+1297,1816,30,Bachelor,Medical,Female,Single
+1298,1818,26,College,Medical,Female,Married
+1299,1821,46,College,Medical,Female,Married
+1300,1822,40,Bachelor,Life Sciences,Female,Divorced
+1301,1823,34,College,Technical Degree,Male,Married
+1302,1824,58,Bachelor,Medical,Male,Divorced
+1303,1826,35,Master,Medical,Male,Married
+1304,1827,47,Bachelor,Life Sciences,Female,Divorced
+1305,1829,40,Bachelor,Life Sciences,Female,Divorced
+1306,1830,54,Master,Medical,Female,Married
+1307,1833,31,Master,Marketing,Female,Married
+1308,1834,28,Bachelor,Medical,Female,Married
+1309,1835,38,Master,Marketing,Female,Married
+1310,1836,26,Bachelor,Medical,Male,Single
+1311,1837,58,Master,Life Sciences,Male,Married
+1312,1839,18,Bachelor,Medical,Female,Single
+1313,1842,31,Doctor,Human Resources,Male,Married
+1314,1844,29,Bachelor,Human Resources,Male,Divorced
+1315,1845,45,Master,Life Sciences,Female,Married
+1316,1847,36,Master,Other,Female,Married
+1317,1849,43,Master,Life Sciences,Male,Married
+1318,1850,27,College,Life Sciences,Female,Single
+1319,1852,29,Below College,Medical,Male,Married
+1320,1853,32,Master,Marketing,Male,Single
+1321,1854,42,Master,Technical Degree,Male,Married
+1322,1856,47,Master,Life Sciences,Female,Single
+1323,1857,46,College,Life Sciences,Male,Divorced
+1324,1858,28,College,Life Sciences,Male,Divorced
+1325,1859,29,Below College,Life Sciences,Male,Divorced
+1326,1860,42,Bachelor,Life Sciences,Male,Single
+1327,1862,32,Master,Marketing,Male,Single
+1328,1863,46,Bachelor,Technical Degree,Female,Divorced
+1329,1864,27,Below College,Medical,Female,Married
+1330,1865,29,Below College,Medical,Male,Married
+1331,1866,43,Bachelor,Medical,Female,Married
+1332,1867,48,Bachelor,Life Sciences,Male,Married
+1333,1868,29,College,Life Sciences,Male,Single
+1334,1869,46,Bachelor,Life Sciences,Female,Married
+1335,1870,27,Bachelor,Life Sciences,Female,Married
+1336,1871,39,Master,Other,Male,Divorced
+1337,1873,55,Master,Technical Degree,Male,Married
+1338,1875,28,Bachelor,Medical,Female,Married
+1339,1876,30,Bachelor,Medical,Male,Single
+1340,1878,22,Below College,Life Sciences,Male,Single
+1341,1880,36,Master,Technical Degree,Female,Married
+1342,1881,31,Bachelor,Life Sciences,Male,Divorced
+1343,1882,34,Bachelor,Life Sciences,Male,Married
+1344,1883,29,Bachelor,Life Sciences,Male,Single
+1345,1885,37,Master,Medical,Male,Married
+1346,1886,35,College,Other,Female,Married
+1347,1888,45,College,Life Sciences,Female,Married
+1348,1890,36,Below College,Human Resources,Male,Single
+1349,1892,40,Master,Life Sciences,Male,Divorced
+1350,1893,26,College,Life Sciences,Female,Married
+1351,1898,27,College,Medical,Female,Single
+1352,1900,48,Bachelor,Medical,Female,Divorced
+1353,1903,44,Master,Life Sciences,Male,Married
+1354,1905,34,Master,Technical Degree,Male,Married
+1355,1907,56,College,Life Sciences,Male,Single
+1356,1908,36,College,Marketing,Male,Married
+1357,1909,41,Bachelor,Marketing,Female,Married
+1358,1911,42,Bachelor,Medical,Male,Married
+1359,1912,31,College,Medical,Female,Divorced
+1360,1915,34,Below College,Medical,Female,Married
+1361,1916,31,Bachelor,Medical,Female,Divorced
+1362,1918,26,Bachelor,Other,Male,Married
+1363,1922,45,Master,Medical,Male,Single
+1364,1924,33,Master,Marketing,Male,Single
+1365,1927,28,College,Life Sciences,Male,Married
+1366,1928,29,Bachelor,Technical Degree,Male,Single
+1367,1929,39,Master,Life Sciences,Female,Married
+1368,1931,27,Master,Technical Degree,Male,Married
+1369,1932,34,Master,Other,Male,Married
+1370,1933,28,College,Marketing,Female,Single
+1371,1934,47,Master,Technical Degree,Male,Married
+1372,1935,56,Doctor,Marketing,Female,Married
+1373,1936,39,College,Medical,Male,Married
+1374,1937,38,Bachelor,Medical,Female,Divorced
+1375,1938,58,Bachelor,Life Sciences,Female,Married
+1376,1939,32,College,Life Sciences,Female,Single
+1377,1940,38,College,Life Sciences,Male,Divorced
+1378,1941,49,Below College,Life Sciences,Male,Married
+1379,1943,42,Master,Marketing,Male,Divorced
+1380,1944,27,Bachelor,Human Resources,Female,Married
+1381,1945,35,Master,Medical,Male,Married
+1382,1947,28,Bachelor,Medical,Male,Single
+1383,1948,31,College,Medical,Male,Divorced
+1384,1949,36,Master,Life Sciences,Male,Married
+1385,1950,34,Bachelor,Marketing,Male,Single
+1386,1951,34,Master,Medical,Male,Divorced
+1387,1952,26,Bachelor,Medical,Male,Single
+1388,1954,29,Bachelor,Life Sciences,Male,Married
+1389,1955,32,Master,Medical,Female,Divorced
+1390,1956,31,Bachelor,Life Sciences,Male,Married
+1391,1960,28,Bachelor,Technical Degree,Male,Divorced
+1392,1961,38,Bachelor,Life Sciences,Male,Single
+1393,1962,35,Master,Life Sciences,Female,Married
+1394,1965,27,Bachelor,Marketing,Male,Single
+1395,1966,32,Master,Life Sciences,Male,Single
+1396,1967,31,Master,Marketing,Male,Married
+1397,1968,53,Master,Life Sciences,Male,Single
+1398,1969,54,College,Life Sciences,Female,Married
+1399,1970,33,College,Life Sciences,Male,Divorced
+1400,1971,43,Bachelor,Life Sciences,Male,Married
+1401,1972,38,Master,Other,Male,Married
+1402,1973,55,Master,Human Resources,Male,Married
+1403,1974,31,Below College,Medical,Female,Divorced
+1404,1975,39,Master,Marketing,Male,Single
+1405,1976,42,College,Life Sciences,Male,Single
+1406,1979,31,Bachelor,Medical,Female,Married
+1407,1980,54,Bachelor,Medical,Female,Single
+1408,1981,24,College,Life Sciences,Male,Single
+1409,1982,23,College,Other,Male,Single
+1410,1985,40,Bachelor,Technical Degree,Female,Married
+1411,1986,40,College,Marketing,Female,Married
+1412,1987,25,Bachelor,Human Resources,Female,Married
+1413,1989,30,College,Medical,Male,Married
+1414,1992,25,Below College,Other,Male,Divorced
+1415,1993,47,Bachelor,Medical,Male,Single
+1416,1994,33,College,Medical,Male,Divorced
+1417,1995,38,Master,Life Sciences,Male,Married
+1418,1996,31,College,Life Sciences,Male,Married
+1419,1997,38,Master,Life Sciences,Male,Married
+1420,1998,42,Master,Life Sciences,Male,Divorced
+1421,1999,41,Bachelor,Life Sciences,Male,Married
+1422,2000,47,Below College,Medical,Female,Married
+1423,2003,35,Master,Medical,Male,Married
+1424,2007,22,College,Life Sciences,Male,Single
+1425,2008,35,Master,Medical,Male,Single
+1426,2009,33,College,Medical,Female,Married
+1427,2010,32,Master,Life Sciences,Female,Single
+1428,2012,40,Master,Life Sciences,Male,Married
+1429,2013,32,Master,Medical,Male,Married
+1430,2014,39,Below College,Life Sciences,Male,Single
+1431,2015,38,Bachelor,Medical,Female,Married
+1432,2016,32,Master,Marketing,Female,Married
+1433,2017,37,Bachelor,Life Sciences,Female,Married
+1434,2018,25,College,Other,Female,Divorced
+1435,2019,52,Master,Life Sciences,Male,Divorced
+1436,2020,44,Bachelor,Medical,Male,Single
+1437,2021,21,Below College,Medical,Male,Single
+1438,2022,39,Bachelor,Life Sciences,Male,Single
+1439,2023,23,Bachelor,Marketing,Male,Married
+1440,2024,36,Bachelor,Medical,Female,Married
+1441,2025,36,College,Life Sciences,Female,Divorced
+1442,2026,56,Master,Life Sciences,Male,Divorced
+1443,2027,29,Master,Medical,Male,Married
+1444,2031,42,Bachelor,Life Sciences,Male,Married
+1445,2032,56,College,Technical Degree,Male,Married
+1446,2034,41,Master,Life Sciences,Female,Married
+1447,2035,34,Bachelor,Marketing,Female,Married
+1448,2036,36,Master,Marketing,Male,Divorced
+1449,2037,41,Bachelor,Life Sciences,Male,Divorced
+1450,2038,32,Bachelor,Technical Degree,Male,Single
+1451,2040,35,Master,Life Sciences,Female,Single
+1452,2041,38,College,Life Sciences,Female,Married
+1453,2044,50,Master,Life Sciences,Male,Divorced
+1454,2045,36,Master,Marketing,Female,Married
+1455,2046,45,Bachelor,Life Sciences,Female,Single
+1456,2048,40,Master,Life Sciences,Male,Single
+1457,2049,35,Master,Life Sciences,Male,Married
+1458,2051,40,Master,Medical,Female,Married
+1459,2052,35,Master,Life Sciences,Female,Married
+1460,2053,29,College,Other,Male,Married
+1461,2054,29,Master,Medical,Female,Single
+1462,2055,50,Bachelor,Marketing,Male,Divorced
+1463,2056,39,Below College,Marketing,Female,Married
+1464,2057,31,Bachelor,Medical,Male,Single
+1465,2060,26,Bachelor,Other,Female,Single
+1466,2061,36,College,Medical,Male,Married
+1467,2062,39,Below College,Medical,Male,Married
+1468,2064,27,Bachelor,Life Sciences,Male,Married
+1469,2065,49,Bachelor,Medical,Male,Married
+1470,2068,34,Bachelor,Medical,Male,Married
